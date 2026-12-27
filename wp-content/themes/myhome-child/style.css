@@ -1,0 +1,786 @@
+/*
+Theme Name: MyHome Child
+Theme URI: https://tangiblewp.com/myhome
+Author: Shokkhom Builders
+Description: Shokkhom Builders Child Theme for MyHome Real Estate WordPress Theme.
+Template: myhome
+Version: 1.0.0
+Text Domain: myhome
+*/
+
+html,
+body {
+    overflow-x: clip;
+}
+
+/* Keep Shokkhom Builders logo crisp and header sleek (70px) across desktop, sticky, and mobile */
+.myhome-menu.myhome-menu--simple {
+    height: 70px !important;
+    min-height: 70px !important;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.myhome-menu-sticky-holder {
+    height: 70px !important;
+}
+
+.myhome-logo img,
+.myhome-menu__logo,
+.myhome-menu__logo img,
+.myhome-menu__logo--sticky img,
+.myhome-menu-wrapper .myhome-logo img,
+.elementor-widget-mh_logo img {
+    max-height: 44px !important;
+    height: 42px !important;
+    width: auto !important;
+    aspect-ratio: auto !important;
+    object-fit: contain;
+}
+
+body.myhome-menu-sticky .myhome-menu {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9998;
+    box-shadow: 0 4px 16px rgba(7, 32, 56, 0.08);
+}
+
+body.admin-bar.myhome-menu-sticky .myhome-menu {
+    top: 32px;
+}
+
+.myhome-attribute__icon svg {
+    width: 15px;
+    height: 15px;
+    display: block;
+    fill: currentColor;
+}
+
+@media (max-width: 767px) {
+    .myhome-menu.myhome-menu--simple {
+        height: 62px !important;
+        min-height: 62px !important;
+    }
+
+    .myhome-menu-sticky-holder {
+        height: 62px !important;
+    }
+
+    .myhome-logo img,
+    .myhome-menu__logo,
+    .myhome-menu__logo img,
+    .myhome-menu__logo--sticky img,
+    .myhome-menu-wrapper .myhome-logo img,
+    .elementor-widget-mh_logo img {
+        max-height: 38px !important;
+        height: 36px !important;
+    }
+}
+
+/* Compact SB User Badge + Crisp High-Contrast Listing Cards & Typography */
+.myhome-listing-card-user__icon-wrapper {
+    flex: 0 0 24px !important;
+    width: 24px !important;
+    height: 24px !important;
+}
+
+.myhome-listing-card-user__icon {
+    width: 24px !important;
+    height: 24px !important;
+    min-width: 24px !important;
+    --mh-user-placeholder-size: 24px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+}
+
+.myhome-listing-card-user {
+    gap: 8px !important;
+    min-width: 0;
+    color: #0F172A !important;
+}
+
+.myhome-listing-card-user__name {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #1E293B !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.myhome-listing-card__bottom {
+    flex-wrap: nowrap !important;
+    padding: 12px 20px !important;
+    min-height: 52px !important;
+    height: auto !important;
+    gap: 10px;
+}
+
+.myhome-listing-card__icons {
+    flex-shrink: 0;
+}
+
+.myhome-listing-card__attributes {
+    gap: 6px !important;
+}
+
+.myhome-attribute {
+    padding: 0 9px !important;
+    height: 28px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    color: #1E293B !important;
+    background: #EEF2F7 !important;
+    border-radius: 6px;
+}
+
+.myhome-attribute__icon,
+.myhome-attribute__icon path {
+    color: #094975 !important;
+    fill: #094975 !important;
+}
+
+.myhome-heading__text,
+.myhome-listing-card__name,
+.myhome-listing-card-name-selector {
+    color: #0F172A !important;
+}
+
+.myhome-listing-card-additional-attribute__value,
+.myhome-listing-card__description,
+[data-id="69f73c9d"] .elementor-widget-text-editor,
+[data-id="69f73c9d"] .elementor-widget-text-editor p {
+    color: #1E293B !important;
+    font-weight: 500 !important;
+}
+
+[data-id="69f73c9d"] .elementor-widget-heading .elementor-heading-title {
+    color: #094975 !important;
+    font-weight: 700 !important;
+}
+
+.myhome-listing-card-additional-attribute__icon svg path {
+    fill: #094975 !important;
+}
+
+/* Keep Contact Us select vertical alignment and single parent chevron clean */
+.wpcf7 select.wpcf7-select,
+.myhome-contact-form-widget select {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    padding-right: 38px !important;
+}
+
+@media (max-width: 1024px) {
+    .myhome-search-map-v2__content {
+        padding-bottom: 84px !important;
+    }
+
+    .myhome-search-map-v2__floating-toggle {
+        bottom: 16px !important;
+    }
+
+    body:has(.myhome-search-map-v2__floating-toggle) .shokkhom-floating-actions {
+        bottom: 72px;
+    }
+}
+
+/* Prevent awkward mid-word line breaks on listing titles */
+.myhome-listing-card__name,
+.myhome-listing-card__title,
+.myhome-listing-card h3,
+.myhome-listing-card a {
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    hyphens: none !important;
+}
+
+/* Sticky bottom-right Call & WhatsApp floating actions */
+.shokkhom-floating-actions {
+    position: fixed;
+    right: 0;
+    bottom: 22px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.shokkhom-fab {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    height: 42px;
+    min-width: 42px;
+    padding: 0 11px;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    background: rgba(9, 73, 117, 0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(209, 194, 146, 0.55);
+    border-right: none;
+    border-radius: 10px 0 0 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+    transition: transform 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+}
+
+.shokkhom-fab-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+    .shokkhom-floating-actions {
+        bottom: 14px;
+    }
+
+    .shokkhom-fab {
+        height: 36px;
+        min-width: 36px;
+        padding: 0 9px;
+    }
+
+    .shokkhom-fab-icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .wpcf7-form {
+        padding-right: 12px;
+    }
+}
+
+.shokkhom-fab-label {
+    max-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    opacity: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #ffffff;
+    transition: max-width 0.25s ease, opacity 0.2s ease, margin-right 0.25s ease;
+}
+
+.shokkhom-fab:hover,
+.shokkhom-fab:focus-visible {
+    transform: translateX(-2px);
+    outline: none;
+}
+
+.shokkhom-fab:hover .shokkhom-fab-label,
+.shokkhom-fab:focus-visible .shokkhom-fab-label {
+    max-width: 115px;
+    opacity: 1;
+    margin-right: 10px;
+}
+
+.shokkhom-fab-call:hover,
+.shokkhom-fab-call:focus-visible {
+    background: #094975;
+    border-color: #D1C292;
+    color: #D1C292 !important;
+}
+
+.shokkhom-fab-whatsapp {
+    background: rgba(15, 118, 65, 0.94);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.shokkhom-fab-whatsapp:hover,
+.shokkhom-fab-whatsapp:focus-visible {
+    background: #1ebe5d;
+    border-color: #ffffff;
+}
+
+/* Shokkhom Builders Video, Dhaka Flat-Share Offer & Walkthrough Showcase */
+.shokkhom-showcase-section {
+    width: 100%;
+    padding: 56px 20px;
+    background: linear-gradient(180deg, #f7f9fc 0%, #ffffff 100%);
+    border-top: 1px solid rgba(9, 73, 117, 0.1);
+    border-bottom: 1px solid rgba(9, 73, 117, 0.1);
+}
+
+.shokkhom-showcase-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+    gap: 40px;
+    align-items: center;
+}
+
+.shokkhom-reel-frame {
+    position: relative;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+    aspect-ratio: 9 / 16;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #072038;
+    border: 2px solid rgba(209, 194, 146, 0.75);
+    box-shadow: 0 22px 48px rgba(9, 73, 117, 0.18);
+}
+
+.shokkhom-reel-video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #072038;
+}
+
+.shokkhom-reel-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(9, 73, 117, 0.92);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border: 1px solid rgba(209, 194, 146, 0.7);
+    pointer-events: none;
+}
+
+.shokkhom-eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #094975;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.shokkhom-showcase-title {
+    margin: 0 0 12px;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.25;
+    font-weight: 800;
+    color: #072038;
+}
+
+.shokkhom-showcase-desc {
+    margin: 0 0 18px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #475569;
+}
+
+.shokkhom-offer-banner {
+    margin: 0 0 20px;
+    padding: 16px 18px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #072038 0%, #094975 100%);
+    color: #ffffff;
+    border: 1px solid rgba(209, 194, 146, 0.65);
+}
+
+.shokkhom-offer-banner strong {
+    display: block;
+    font-size: 16px;
+    color: #D1C292;
+    margin-bottom: 4px;
+}
+
+.shokkhom-offer-banner p {
+    margin: 0 0 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #e2e8f0;
+}
+
+.shokkhom-offer-banner a {
+    color: #D1C292;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.shokkhom-media-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+    align-items: start;
+}
+
+#shokkhom-video-showcase,
+.myhome-listing-section,
+.shokkhom-yt-playlist,
+#shokkhom-home-yt-player,
+.myhome-listing-section__embed {
+    overflow-anchor: none;
+}
+
+#shokkhom-home-yt-player,
+.myhome-listing-section__embed {
+    scroll-margin-top: 96px;
+}
+
+.shokkhom-media-box {
+    border-radius: 12px;
+    overflow: hidden;
+    background: #072038;
+    border: 1px solid rgba(9, 73, 117, 0.16);
+    aspect-ratio: var(--shk-video-ar, 16 / 9);
+    position: relative;
+}
+
+.shokkhom-media-box.shokkhom-fb-landscape-mode {
+    aspect-ratio: auto !important;
+    height: auto !important;
+    padding: 0;
+    background: #072038;
+    text-align: center;
+}
+
+.shokkhom-media-box.shokkhom-fb-reel-mode {
+    aspect-ratio: auto !important;
+    height: auto !important;
+    padding: 10px 10px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #072038;
+    text-align: center;
+}
+
+.shokkhom-media-box video {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+    object-fit: contain !important;
+    background: #072038;
+}
+
+.shokkhom-media-box iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.shokkhom-media-box.shokkhom-fb-landscape-mode video,
+.shokkhom-media-box.shokkhom-fb-landscape-mode iframe {
+    width: 100% !important;
+    height: auto !important;
+    max-height: min(440px, 60vh) !important;
+    aspect-ratio: var(--shk-video-ar, 16 / 9);
+    margin: 0 auto;
+    background: #000000;
+    object-fit: contain !important;
+}
+
+.shokkhom-media-box.shokkhom-fb-reel-mode video {
+    width: 100% !important;
+    height: auto !important;
+    max-height: min(430px, 58vh) !important;
+    margin: 0 auto;
+    border-radius: 10px;
+    background: #000000;
+    object-fit: contain !important;
+}
+
+.shokkhom-media-box.shokkhom-fb-reel-mode iframe {
+    width: 100% !important;
+    max-width: min(320px, 100%) !important;
+    height: min(430px, 58vh) !important;
+    margin: 0 auto;
+    border-radius: 10px;
+    background: #000000;
+}
+
+.shokkhom-media-box.shokkhom-fb-landscape-mode .shokkhom-fb-fallback-bar {
+    padding: 6px 10px 8px;
+    margin-top: 0;
+}
+
+.shokkhom-cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.shokkhom-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 36px;
+    padding: 7px 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-decoration: none !important;
+    transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.shokkhom-btn svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    display: block;
+}
+
+.shokkhom-btn:hover {
+    transform: translateY(-1px);
+}
+
+.shokkhom-btn-primary {
+    background: #094975;
+    color: #ffffff !important;
+    border: 1px solid #094975;
+}
+
+.shokkhom-btn-whatsapp {
+    background: #0f7641;
+    color: #ffffff !important;
+    border: 1px solid #0f7641;
+}
+
+.shokkhom-btn-fb {
+    background: #1877f2;
+    color: #ffffff !important;
+    border: 1px solid #1877f2;
+}
+
+.shokkhom-btn-yt {
+    background: #dc2626;
+    color: #ffffff !important;
+    border: 1px solid #dc2626;
+}
+
+.shokkhom-btn-outline {
+    background: #ffffff;
+    color: #094975 !important;
+    border: 1px solid #094975;
+}
+
+/* Shokkhom Builders Video Playlist Switcher */
+.shokkhom-yt-playlist {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px solid rgba(9, 73, 117, 0.14);
+}
+
+.shokkhom-yt-playlist--compact {
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.shokkhom-yt-playlist__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #072038;
+}
+
+.shokkhom-yt-playlist__head a {
+    color: #094975;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+.shokkhom-yt-playlist__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.shokkhom-yt-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px;
+    border-radius: 9px;
+    border: 1px solid rgba(9, 73, 117, 0.15);
+    background: #ffffff;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.shokkhom-yt-item:hover {
+    border-color: #094975;
+    transform: translateY(-1px);
+}
+
+.shokkhom-yt-item.is-active {
+    border-color: #C59B27;
+    box-shadow: 0 0 0 2px rgba(197, 155, 39, 0.28);
+    background: #fffdf7;
+}
+
+.shokkhom-yt-item__thumb {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #072038;
+}
+
+.shokkhom-yt-item__thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.shokkhom-yt-item__badge {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(7, 32, 56, 0.88);
+    color: #D1C292;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.shokkhom-yt-item__badge.is-fb {
+    background: #1877f2;
+    color: #ffffff;
+}
+
+.shokkhom-yt-playlist__links {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.myhome-listing-section__embed.shokkhom-fb-landscape-mode,
+.myhome-listing-section__embed.shokkhom-fb-reel-mode {
+    height: auto !important;
+    padding: 12px 12px 10px !important;
+    background: #072038;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.myhome-listing-section__embed.shokkhom-fb-landscape-mode {
+    padding: 0 0 10px !important;
+    overflow: hidden;
+}
+
+.myhome-listing-section__embed.shokkhom-fb-landscape-mode iframe,
+.myhome-listing-section__embed.shokkhom-fb-landscape-mode video {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: min(500px, 64vh) !important;
+    aspect-ratio: var(--shk-video-ar, 16 / 9);
+    margin: 0 auto;
+    background: #000000;
+    object-fit: contain !important;
+}
+
+.myhome-listing-section__embed.shokkhom-fb-reel-mode video {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: min(500px, 64vh) !important;
+    margin: 0 auto;
+    border-radius: 10px;
+    background: #000000;
+    object-fit: contain !important;
+}
+
+.myhome-listing-section__embed.shokkhom-fb-reel-mode iframe {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    width: 100% !important;
+    max-width: min(340px, 100%) !important;
+    height: min(500px, 64vh) !important;
+    margin: 0 auto;
+    border-radius: 10px;
+    background: #000000;
+}
+
+.shokkhom-fb-fallback-bar {
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.shokkhom-fb-fallback-bar a {
+    color: #D1C292;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.shokkhom-yt-item__title {
+    font-size: 12px;
+    line-height: 1.38;
+    font-weight: 600;
+    color: #1e293b;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+@media (max-width: 767px) {
+    .shokkhom-yt-playlist__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shokkhom-yt-playlist__head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 960px) {
+    .shokkhom-showcase-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .shokkhom-media-grid {
+        grid-template-columns: 1fr;
+    }
+}
