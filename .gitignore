@@ -1,5 +1,6 @@
-# Backup snapshots & local logs
+# Backup snapshots, temp upgrade dir & local logs
 _backups/
+wp-content/upgrade/
 *.log
 *.zip
 *.rar
