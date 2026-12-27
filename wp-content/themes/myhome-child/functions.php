@@ -560,3 +560,196 @@ add_filter( 'pre_wp_mail', static function ( $return ) {
 	}
 	return $return;
 }, 10 );
+
+/**
+ * Organizes Single Property Listing sections below Description (Overview, Features, Location, Video)
+ * into a clean Beyot-inspired tabbed panel with navy (#0F172A) & gold (#D4AF37) Shokkhom branding.
+ */
+add_action( 'wp_footer', static function () {
+	if ( is_admin() || ! is_singular( 'myhome_listing' ) ) {
+		return;
+	}
+	?>
+	<script>
+	(function() {
+		var descWidget = document.querySelector('.elementor-widget-mh_listing_description');
+		if (!descWidget || !descWidget.parentElement) return;
+
+		var parent = descWidget.parentElement;
+		if (parent.querySelector('.shokkhom-listing-tabs-bar')) return;
+
+		var tabSpecs = [
+			{
+				key: 'overview',
+				label: 'Overview',
+				selector: '.elementor-widget-mh_listing_attributes_v4',
+				icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>'
+			},
+			{
+				key: 'features',
+				label: 'Features',
+				selector: '.elementor-widget-mh_listing_features',
+				icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>'
+			},
+			{
+				key: 'location',
+				label: 'Location',
+				selector: '.elementor-widget-mh_listing_map',
+				icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>'
+			},
+			{
+				key: 'video',
+				label: 'Video',
+				selector: '.elementor-widget-mh_listing_embed_field',
+				icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>'
+			}
+		];
+
+		function hasWidgetContent(el) {
+			if (!el) return false;
+			if (el.querySelector('.myhome-listing-section, .myhome-single-map, mh-simple-map, video, iframe')) return true;
+			return (el.textContent || '').trim().length > 0;
+		}
+
+		var tabs = [];
+		tabSpecs.forEach(function(spec) {
+			var panel = parent.querySelector(spec.selector);
+			if (hasWidgetContent(panel)) {
+				tabs.push({
+					key: spec.key,
+					label: spec.label,
+					icon: spec.icon,
+					panel: panel
+				});
+			}
+		});
+
+		if (tabs.length < 2) return;
+
+		parent.classList.add('shokkhom-tabs-parent');
+
+		// Ensure widgets that belong after the tabs stay neatly below the tab panel in flex layout.
+		var afterSelectors = ['.elementor-widget-mh_mortgage_calculator', '.elementor-widget-mh_listing_reviews'];
+		afterSelectors.forEach(function(sel) {
+			var afterEl = parent.querySelector(sel);
+			if (afterEl) afterEl.classList.add('shokkhom-tabs-after');
+		});
+
+		var tabBar = document.createElement('div');
+		tabBar.className = 'shokkhom-listing-tabs-bar';
+		tabBar.setAttribute('role', 'tablist');
+		tabBar.setAttribute('aria-label', 'Property Details Sections');
+
+		tabs.forEach(function(t, idx) {
+			var btnId = 'shokkhom-tab-btn-' + t.key;
+			var panelId = 'shokkhom-tab-panel-' + t.key;
+
+			var btn = document.createElement('button');
+			btn.type = 'button';
+			btn.id = btnId;
+			btn.className = 'shokkhom-listing-tab-btn';
+			btn.setAttribute('role', 'tab');
+			btn.setAttribute('aria-controls', panelId);
+			btn.setAttribute('data-tab-key', t.key);
+			btn.innerHTML = t.icon + '<span>' + t.label + '</span>';
+
+			t.panel.id = t.panel.id || panelId;
+			t.panel.classList.add('shokkhom-tab-panel');
+			t.panel.setAttribute('role', 'tabpanel');
+			t.panel.setAttribute('aria-labelledby', btnId);
+
+			btn.addEventListener('click', function() {
+				activateTab(t.key, true);
+			});
+
+			btn.addEventListener('keydown', function(e) {
+				var nextIdx = -1;
+				if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
+				else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
+				else if (e.key === 'Home') nextIdx = 0;
+				else if (e.key === 'End') nextIdx = tabs.length - 1;
+				if (nextIdx >= 0) {
+					e.preventDefault();
+					tabs[nextIdx].btn.focus();
+					activateTab(tabs[nextIdx].key, true);
+				}
+			});
+
+			t.btn = btn;
+			tabBar.appendChild(btn);
+		});
+
+		descWidget.insertAdjacentElement('afterend', tabBar);
+
+		function resizeMapPanel(panel) {
+			var triggerResize = function() {
+				window.dispatchEvent(new Event('resize'));
+				panel.querySelectorAll('.myhome-app').forEach(function(appEl) {
+					if (appEl.__vue__ && appEl.__vue__.$children) {
+						appEl.__vue__.$children.forEach(function(child) {
+							if (child.adapter && typeof child.adapter.resize === 'function') {
+								try { child.adapter.resize(); } catch (e) {}
+							}
+						});
+					}
+				});
+			};
+			requestAnimationFrame(triggerResize);
+			setTimeout(triggerResize, 120);
+			setTimeout(triggerResize, 360);
+		}
+
+		function activateTab(key, userAction) {
+			tabs.forEach(function(t) {
+				var active = (t.key === key);
+				t.btn.classList.toggle('is-active', active);
+				t.btn.setAttribute('aria-selected', active ? 'true' : 'false');
+				t.btn.setAttribute('tabindex', active ? '0' : '-1');
+
+				if (active) {
+					t.panel.classList.remove('shokkhom-tab-panel--hidden');
+					if (t.key === 'location') {
+						resizeMapPanel(t.panel);
+					}
+				} else {
+					t.panel.classList.add('shokkhom-tab-panel--hidden');
+					if (t.key === 'video') {
+						t.panel.querySelectorAll('video').forEach(function(v) {
+							try { v.pause(); } catch (e) {}
+						});
+					}
+				}
+			});
+
+			if (userAction && window.history && window.history.replaceState) {
+				try {
+					window.history.replaceState(null, '', '#tab-' + key);
+				} catch (e) {}
+			}
+		}
+
+		// Connect header "See on the Map" click to activate Location tab and resize map smoothly.
+		document.addEventListener('click', function(e) {
+			var mapTrigger = e.target.closest('.myhome-listing-address__link-to-map');
+			if (!mapTrigger) return;
+			var hasLocation = tabs.some(function(t) { return t.key === 'location'; });
+			if (!hasLocation) return;
+			e.preventDefault();
+			e.stopPropagation();
+			activateTab('location', true);
+			var rect = tabBar.getBoundingClientRect();
+			var offset = (document.body && document.body.classList.contains('admin-bar') && window.innerWidth > 600) ? 116 : 86;
+			window.scrollTo({ top: Math.max(0, window.pageYOffset + rect.top - offset), behavior: 'smooth' });
+		}, true);
+
+		// Determine initial active tab (supports #tab-features / #tab-location / #tab-video deep links).
+		var initialKey = tabs[0].key;
+		var hash = (window.location.hash || '').replace('#tab-', '').toLowerCase();
+		if (hash && tabs.some(function(t) { return t.key === hash; })) {
+			initialKey = hash;
+		}
+		activateTab(initialKey, false);
+	})();
+	</script>
+	<?php
+}, 25 );

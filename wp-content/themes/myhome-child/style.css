@@ -784,3 +784,140 @@ body.admin-bar.myhome-menu-sticky .myhome-menu {
         grid-template-columns: 1fr;
     }
 }
+
+/* Single Listing Page: Beyot-inspired Tabbed Details (Overview / Features / Location / Video) */
+.shokkhom-tabs-parent {
+    row-gap: 0 !important;
+}
+
+.shokkhom-tabs-parent > .elementor-widget:not(.shokkhom-tab-panel) {
+    margin-bottom: 20px !important;
+}
+
+.shokkhom-tabs-parent > .elementor-widget:last-child {
+    margin-bottom: 0 !important;
+}
+
+.shokkhom-tabs-parent .elementor-widget-mh_listing_description {
+    order: 10 !important;
+    margin-bottom: 22px !important;
+}
+
+.shokkhom-listing-tabs-bar {
+    order: 20 !important;
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0;
+    background: #0F172A;
+    border-radius: 8px 8px 0 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+}
+
+.shokkhom-listing-tabs-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.shokkhom-listing-tab-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex: 0 0 auto;
+    min-height: 48px;
+    padding: 13px 24px;
+    margin: 0;
+    border: 0;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    background-color: transparent !important;
+    color: #E2E8F0 !important;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: none;
+}
+
+.shokkhom-listing-tab-btn svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    opacity: 0.85;
+}
+
+.shokkhom-listing-tab-btn:hover,
+.shokkhom-listing-tab-btn:focus-visible {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #FFFFFF !important;
+    outline: none;
+}
+
+.shokkhom-listing-tab-btn.is-active,
+.shokkhom-listing-tab-btn.is-active:hover,
+.shokkhom-listing-tab-btn.is-active:focus-visible {
+    background-color: #D4AF37 !important;
+    color: #0F172A !important;
+    font-weight: 700;
+    border-right-color: transparent;
+}
+
+.shokkhom-listing-tab-btn.is-active svg {
+    opacity: 1;
+}
+
+.shokkhom-tab-panel {
+    order: 30 !important;
+    width: 100%;
+    margin: 0 0 24px !important;
+    padding: 24px !important;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-top: 3px solid #D4AF37;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+}
+
+.shokkhom-tab-panel--hidden {
+    display: none !important;
+}
+
+.shokkhom-tab-panel .myhome-listing-section {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+    border-bottom: none !important;
+}
+
+.shokkhom-tab-panel .myhome-listing-section__label {
+    display: none !important;
+}
+
+.shokkhom-tab-panel .myhome-listing-map-anchor {
+    display: none !important;
+}
+
+.shokkhom-tabs-after {
+    order: 40 !important;
+}
+
+@media (max-width: 767px) {
+    .shokkhom-listing-tab-btn {
+        flex: 1 0 auto;
+        min-height: 44px;
+        padding: 11px 14px;
+        font-size: 13px;
+        gap: 6px;
+    }
+
+    .shokkhom-tab-panel {
+        padding: 16px 14px !important;
+        margin-bottom: 22px !important;
+    }
+}
