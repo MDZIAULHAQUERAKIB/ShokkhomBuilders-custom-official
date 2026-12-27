@@ -1,0 +1,36 @@
+<?php
+
+add_filter('tdf/slugs', static function () {
+    return [
+        'listing' => 'listing',
+        'listings' => 'listings',
+        'pagination' => 'pagination',
+        'newest' => 'newest',
+        'oldest' => 'oldest',
+        'most_relevant' => 'most-relevant',
+        'high_to_low' => 'high-to-low',
+        'low_to_high' => 'low-to-high',
+        '-from' => '-from',
+        '-to' => '-to',
+        'sw-lat' => 'sw-lat',
+        'sw-lng' => 'sw-lng',
+        'ne-lat' => 'ne-lat',
+        'ne-lng' => 'ne-lng',
+        'place-id' => 'place-id',
+        'polygon' => 'polygon',
+        'radius' => 'radius',
+        'tab' => 'tab',
+        'login' => 'login',
+        'register' => 'register',
+        'view' => 'view',
+        'card' => 'card',
+        'row' => 'row',
+        'sort-by' => 'sort-by',
+        'keyword' => 'keyword',
+        'user' => 'user',
+        'name_asc' => 'name-asc',
+        'users' => 'users',
+        'email_confirmation' => 'email-confirmation',
+        'set-password' => 'set-password',
+    ];
+});

@@ -1,0 +1,4058 @@
+# Copyright (C) 2026 TangibleWP
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MyHome 3.1.76\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/myhome\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-07-27T13:11:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: myhome\n"
+
+#. Theme Name of the theme
+#: myhome-legacy
+msgid "MyHome"
+msgstr ""
+
+#. Theme URI of the theme
+#: myhome-legacy
+msgid "https://tangiblewp.com/myhome"
+msgstr ""
+
+#. Description of the theme
+#: myhome-legacy
+msgid "MyHome - Premium Real Estate WordPress Theme"
+msgstr ""
+
+#. Author of the theme
+#: myhome-legacy
+msgid "TangibleWP"
+msgstr ""
+
+#. Author URI of the theme
+#: myhome-legacy
+msgid "http://tangiblewp.com"
+msgstr ""
+
+#: basic.php:208
+msgid "Our Latest News"
+msgstr ""
+
+#: functions.php:62
+msgid "MyHome Theme Default Menu"
+msgstr ""
+
+#: functions.php:68
+#: functions.php:148
+msgid "MyHome Sidebar"
+msgstr ""
+
+#: functions.php:70
+#: functions.php:150
+#: myhome-legacy/includes/class-myhome-init.php:400
+#: myhome-legacy/includes/class-myhome-init.php:412
+#: myhome-legacy/includes/class-myhome-init.php:424
+#: myhome-legacy/includes/class-myhome-init.php:435
+#: myhome-legacy/includes/class-myhome-init.php:446
+#: myhome-legacy/includes/class-myhome-init.php:464
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php:82
+#: myhome-legacy/includes/class-myhome-plugins.php:122
+msgid "Contact Form 7"
+msgstr ""
+
+#: functions.php:87
+#: src/version-selector.php:23
+msgid "Elementor"
+msgstr ""
+
+#: functions.php:95
+#: myhome-legacy/includes/class-myhome-plugins.php:72
+msgid "MyHome Core"
+msgstr ""
+
+#: functions.php:104
+#: myhome-legacy/includes/class-myhome-plugins.php:92
+msgid "MyHome Updater"
+msgstr ""
+
+#: myhome-legacy/404.php:19
+#: myhome-legacy/includes/class-myhome-redux.php:5334
+#: templates/blog/404.php:17
+msgid "404"
+msgstr ""
+
+#: myhome-legacy/404.php:20
+#: myhome-legacy/includes/class-myhome-redux.php:5341
+msgid "Page not found"
+msgstr ""
+
+#: myhome-legacy/author.php:20
+msgid "List of agents"
+msgstr ""
+
+#: myhome-legacy/comments.php:14
+msgctxt "comments title"
+msgid "One Comment"
+msgid_plural "%1$s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: myhome-legacy/header.php:71
+msgid "Currency "
+msgstr ""
+
+#: myhome-legacy/header.php:78
+msgid "Any"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-acf.php:37
+#: myhome-legacy/includes/class-myhome-acf.php:92
+msgid "Page settings"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-acf.php:66
+#: myhome-legacy/includes/class-myhome-acf.php:128
+#: myhome-legacy/includes/class-myhome-redux.php:596
+#: myhome-legacy/includes/class-myhome-redux.php:1665
+msgid "Menu"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-acf.php:71
+#: myhome-legacy/includes/class-myhome-acf.php:133
+#: myhome-legacy/includes/class-myhome-redux.php:3768
+#: myhome-legacy/includes/class-myhome-redux.php:4816
+msgid "Default"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-acf.php:72
+#: myhome-legacy/includes/class-myhome-acf.php:134
+msgid "Transparent"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-acf.php:73
+#: myhome-legacy/includes/class-myhome-acf.php:135
+msgid "Transparent - dark gradient"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-acf.php:80
+msgid "Image wide"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-acf.php:81
+msgid "Recommended size 1920x500 px"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:45
+msgid "Send comment"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:87
+msgid "Comment navigation"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:88
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:89
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:120
+msgid "Name*"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:124
+msgid "Email*"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:127
+msgid "Website"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:132
+msgid "Comment"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:136
+#, php-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:143
+#, php-format
+msgid "Logged in as <a href=\"%1$s\">%2$s</a>."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:147
+msgid "Log out of this account"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:148
+msgid "Log out &raquo;"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:150
+msgid "Send Comment"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:152
+msgid "Leave a reply"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:153
+#, php-format
+msgid "Comment to %s"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:166
+msgid "Your comment is awaiting moderation"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:180
+msgid "edit comment"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:191
+msgid "Reply"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:208
+msgid "1 comment"
+msgid_plural "%1$s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: myhome-legacy/includes/class-myhome-comments.php:219
+msgid "Comments are closed."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:128
+#: myhome-legacy/includes/class-myhome-redux.php:111
+msgid "MyHome Theme"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:133
+msgid "Frequently asked questions"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:139
+msgid "How to change currency?"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:145
+msgid "How to translate everything to my language?"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:153
+msgid "How to configure payments - PayPal / Stripe via WooCommerce Integration"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:161
+msgid "How\tIDX / MLS integration works?"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:168
+msgid "Why some of the plugins ask for update / activation code?"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:176
+msgid "How to update MyHome?"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:183
+msgid "Visit MyHome Knowledge Base"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:191
+msgid "How Page Builder works?"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:222
+msgid "Development Mode is enabled. Turn it OFF when your site is ready, it will make it much faster (MyHome Theme > General > Development mode)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:234
+msgid "Enter client name"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:236
+msgid "Enter testimonial name"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:258
+msgid "MyHome Theme - Google API Key is not set. Paste your Google Maps Api Key in your /wp-admin/ >> MyHome Theme >> Map "
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:299
+msgid "To view this protected post, enter the password below:"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:305
+msgid "Submit"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:338
+#: myhome-legacy/templates/searchform.php:2
+#: searchform.php:18
+msgid "Search for:"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:340
+msgid "Search ..."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:398
+msgid "MH Sidebar"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:410
+msgid "MH Blog Sidebar"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:422
+msgid "MH Property Page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:433
+msgid "Sidebar v2"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:444
+msgid "MH Listing"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-init.php:462
+msgid "MH Sidebar Footer"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-layout.php:966
+#: myhome-legacy/includes/class-myhome-redux.php:3279
+msgid "Read more"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-plugins.php:82
+msgid "MyHome IDX Broker"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-plugins.php:102
+msgid "Advanced Custom Fields PRO"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-plugins.php:112
+msgid "WPBakery Visual Composer"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-plugins.php:131
+msgid "Redux Framework"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-plugins.php:140
+msgid "Slider Revolution"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-plugins.php:150
+msgid "Mega Main Menu"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-plugins.php:160
+msgid "Ultimate Addons for WPBakery Page Builder"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-plugins.php:170
+msgid "Easy Social Share Buttons"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-plugins.php:180
+msgid "MyHome Demo Importer"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:150
+#: myhome-legacy/includes/class-myhome-redux.php:504
+#: myhome-legacy/includes/class-myhome-redux.php:1589
+#: myhome-legacy/includes/class-myhome-redux.php:3559
+#: myhome-legacy/includes/class-myhome-redux.php:3893
+msgid "General"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:158
+#: myhome-legacy/includes/class-myhome-redux.php:5350
+msgid "Primary color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:159
+msgid "Set primary color for all elements"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:479
+msgid "Development mode"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:480
+msgid "This option disable built in \"MyHome Cache\" so you can easier make changes to cacheable content (e.g. it will be easier to make MyHome multilingual with WPML Plugin). Turn it \"off\" when WordPress is \"live\" so MyHome will work much faster."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:487
+msgid "Load combined and minified MyHome Theme CSS files"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:496
+#: myhome-legacy/includes/class-myhome-redux.php:2852
+msgid "Custom colors"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:509
+#: myhome-legacy/includes/class-myhome-redux.php:775
+#: myhome-legacy/includes/class-myhome-redux.php:1594
+#: myhome-legacy/includes/class-myhome-redux.php:1814
+msgid "Page background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:510
+#: myhome-legacy/includes/class-myhome-redux.php:515
+#: myhome-legacy/includes/class-myhome-redux.php:520
+#: myhome-legacy/includes/class-myhome-redux.php:525
+#: myhome-legacy/includes/class-myhome-redux.php:530
+#: myhome-legacy/includes/class-myhome-redux.php:535
+#: myhome-legacy/includes/class-myhome-redux.php:540
+#: myhome-legacy/includes/class-myhome-redux.php:545
+#: myhome-legacy/includes/class-myhome-redux.php:556
+#: myhome-legacy/includes/class-myhome-redux.php:561
+#: myhome-legacy/includes/class-myhome-redux.php:566
+#: myhome-legacy/includes/class-myhome-redux.php:571
+#: myhome-legacy/includes/class-myhome-redux.php:576
+#: myhome-legacy/includes/class-myhome-redux.php:581
+#: myhome-legacy/includes/class-myhome-redux.php:586
+#: myhome-legacy/includes/class-myhome-redux.php:591
+#: myhome-legacy/includes/class-myhome-redux.php:602
+#: myhome-legacy/includes/class-myhome-redux.php:607
+#: myhome-legacy/includes/class-myhome-redux.php:612
+#: myhome-legacy/includes/class-myhome-redux.php:617
+#: myhome-legacy/includes/class-myhome-redux.php:622
+#: myhome-legacy/includes/class-myhome-redux.php:627
+#: myhome-legacy/includes/class-myhome-redux.php:632
+#: myhome-legacy/includes/class-myhome-redux.php:637
+#: myhome-legacy/includes/class-myhome-redux.php:642
+#: myhome-legacy/includes/class-myhome-redux.php:653
+#: myhome-legacy/includes/class-myhome-redux.php:658
+#: myhome-legacy/includes/class-myhome-redux.php:663
+#: myhome-legacy/includes/class-myhome-redux.php:674
+#: myhome-legacy/includes/class-myhome-redux.php:679
+#: myhome-legacy/includes/class-myhome-redux.php:684
+#: myhome-legacy/includes/class-myhome-redux.php:689
+#: myhome-legacy/includes/class-myhome-redux.php:694
+#: myhome-legacy/includes/class-myhome-redux.php:705
+#: myhome-legacy/includes/class-myhome-redux.php:710
+#: myhome-legacy/includes/class-myhome-redux.php:715
+#: myhome-legacy/includes/class-myhome-redux.php:720
+#: myhome-legacy/includes/class-myhome-redux.php:725
+#: myhome-legacy/includes/class-myhome-redux.php:730
+#: myhome-legacy/includes/class-myhome-redux.php:735
+#: myhome-legacy/includes/class-myhome-redux.php:740
+#: myhome-legacy/includes/class-myhome-redux.php:745
+#: myhome-legacy/includes/class-myhome-redux.php:750
+#: myhome-legacy/includes/class-myhome-redux.php:755
+#: myhome-legacy/includes/class-myhome-redux.php:760
+#: myhome-legacy/includes/class-myhome-redux.php:765
+#: myhome-legacy/includes/class-myhome-redux.php:776
+#: myhome-legacy/includes/class-myhome-redux.php:781
+#: myhome-legacy/includes/class-myhome-redux.php:786
+#: myhome-legacy/includes/class-myhome-redux.php:791
+#: myhome-legacy/includes/class-myhome-redux.php:796
+#: myhome-legacy/includes/class-myhome-redux.php:801
+#: myhome-legacy/includes/class-myhome-redux.php:806
+#: myhome-legacy/includes/class-myhome-redux.php:811
+#: myhome-legacy/includes/class-myhome-redux.php:816
+#: myhome-legacy/includes/class-myhome-redux.php:821
+#: myhome-legacy/includes/class-myhome-redux.php:826
+#: myhome-legacy/includes/class-myhome-redux.php:831
+#: myhome-legacy/includes/class-myhome-redux.php:836
+#: myhome-legacy/includes/class-myhome-redux.php:847
+#: myhome-legacy/includes/class-myhome-redux.php:852
+#: myhome-legacy/includes/class-myhome-redux.php:857
+#: myhome-legacy/includes/class-myhome-redux.php:862
+#: myhome-legacy/includes/class-myhome-redux.php:867
+#: myhome-legacy/includes/class-myhome-redux.php:872
+#: myhome-legacy/includes/class-myhome-redux.php:877
+#: myhome-legacy/includes/class-myhome-redux.php:882
+#: myhome-legacy/includes/class-myhome-redux.php:887
+#: myhome-legacy/includes/class-myhome-redux.php:892
+#: myhome-legacy/includes/class-myhome-redux.php:903
+#: myhome-legacy/includes/class-myhome-redux.php:908
+#: myhome-legacy/includes/class-myhome-redux.php:913
+#: myhome-legacy/includes/class-myhome-redux.php:918
+#: myhome-legacy/includes/class-myhome-redux.php:923
+#: myhome-legacy/includes/class-myhome-redux.php:928
+#: myhome-legacy/includes/class-myhome-redux.php:933
+#: myhome-legacy/includes/class-myhome-redux.php:938
+#: myhome-legacy/includes/class-myhome-redux.php:943
+#: myhome-legacy/includes/class-myhome-redux.php:948
+#: myhome-legacy/includes/class-myhome-redux.php:953
+#: myhome-legacy/includes/class-myhome-redux.php:958
+#: myhome-legacy/includes/class-myhome-redux.php:963
+#: myhome-legacy/includes/class-myhome-redux.php:968
+#: myhome-legacy/includes/class-myhome-redux.php:973
+#: myhome-legacy/includes/class-myhome-redux.php:978
+#: myhome-legacy/includes/class-myhome-redux.php:983
+#: myhome-legacy/includes/class-myhome-redux.php:988
+#: myhome-legacy/includes/class-myhome-redux.php:993
+#: myhome-legacy/includes/class-myhome-redux.php:1004
+#: myhome-legacy/includes/class-myhome-redux.php:1009
+#: myhome-legacy/includes/class-myhome-redux.php:1014
+#: myhome-legacy/includes/class-myhome-redux.php:1019
+#: myhome-legacy/includes/class-myhome-redux.php:1024
+#: myhome-legacy/includes/class-myhome-redux.php:1029
+#: myhome-legacy/includes/class-myhome-redux.php:1034
+#: myhome-legacy/includes/class-myhome-redux.php:1039
+#: myhome-legacy/includes/class-myhome-redux.php:1044
+#: myhome-legacy/includes/class-myhome-redux.php:1049
+#: myhome-legacy/includes/class-myhome-redux.php:1054
+#: myhome-legacy/includes/class-myhome-redux.php:1065
+#: myhome-legacy/includes/class-myhome-redux.php:1070
+#: myhome-legacy/includes/class-myhome-redux.php:1075
+#: myhome-legacy/includes/class-myhome-redux.php:1080
+#: myhome-legacy/includes/class-myhome-redux.php:1085
+#: myhome-legacy/includes/class-myhome-redux.php:1090
+#: myhome-legacy/includes/class-myhome-redux.php:1095
+#: myhome-legacy/includes/class-myhome-redux.php:1100
+#: myhome-legacy/includes/class-myhome-redux.php:1105
+#: myhome-legacy/includes/class-myhome-redux.php:1110
+#: myhome-legacy/includes/class-myhome-redux.php:1115
+#: myhome-legacy/includes/class-myhome-redux.php:1126
+#: myhome-legacy/includes/class-myhome-redux.php:1131
+#: myhome-legacy/includes/class-myhome-redux.php:1136
+#: myhome-legacy/includes/class-myhome-redux.php:1141
+#: myhome-legacy/includes/class-myhome-redux.php:1146
+#: myhome-legacy/includes/class-myhome-redux.php:1151
+#: myhome-legacy/includes/class-myhome-redux.php:1156
+#: myhome-legacy/includes/class-myhome-redux.php:1167
+#: myhome-legacy/includes/class-myhome-redux.php:1172
+#: myhome-legacy/includes/class-myhome-redux.php:1177
+#: myhome-legacy/includes/class-myhome-redux.php:1182
+#: myhome-legacy/includes/class-myhome-redux.php:1187
+#: myhome-legacy/includes/class-myhome-redux.php:1192
+#: myhome-legacy/includes/class-myhome-redux.php:1197
+#: myhome-legacy/includes/class-myhome-redux.php:1202
+#: myhome-legacy/includes/class-myhome-redux.php:1207
+#: myhome-legacy/includes/class-myhome-redux.php:1212
+#: myhome-legacy/includes/class-myhome-redux.php:1217
+#: myhome-legacy/includes/class-myhome-redux.php:1222
+#: myhome-legacy/includes/class-myhome-redux.php:1227
+#: myhome-legacy/includes/class-myhome-redux.php:1232
+#: myhome-legacy/includes/class-myhome-redux.php:1237
+#: myhome-legacy/includes/class-myhome-redux.php:1242
+#: myhome-legacy/includes/class-myhome-redux.php:1247
+#: myhome-legacy/includes/class-myhome-redux.php:1252
+#: myhome-legacy/includes/class-myhome-redux.php:1257
+#: myhome-legacy/includes/class-myhome-redux.php:1262
+#: myhome-legacy/includes/class-myhome-redux.php:1267
+#: myhome-legacy/includes/class-myhome-redux.php:1272
+#: myhome-legacy/includes/class-myhome-redux.php:1283
+#: myhome-legacy/includes/class-myhome-redux.php:1288
+#: myhome-legacy/includes/class-myhome-redux.php:1293
+#: myhome-legacy/includes/class-myhome-redux.php:1298
+#: myhome-legacy/includes/class-myhome-redux.php:1303
+#: myhome-legacy/includes/class-myhome-redux.php:1308
+#: myhome-legacy/includes/class-myhome-redux.php:1313
+#: myhome-legacy/includes/class-myhome-redux.php:1318
+#: myhome-legacy/includes/class-myhome-redux.php:1323
+#: myhome-legacy/includes/class-myhome-redux.php:1328
+#: myhome-legacy/includes/class-myhome-redux.php:1333
+#: myhome-legacy/includes/class-myhome-redux.php:1344
+#: myhome-legacy/includes/class-myhome-redux.php:1350
+#: myhome-legacy/includes/class-myhome-redux.php:1356
+#: myhome-legacy/includes/class-myhome-redux.php:1362
+#: myhome-legacy/includes/class-myhome-redux.php:1368
+#: myhome-legacy/includes/class-myhome-redux.php:1374
+#: myhome-legacy/includes/class-myhome-redux.php:1379
+#: myhome-legacy/includes/class-myhome-redux.php:1390
+#: myhome-legacy/includes/class-myhome-redux.php:1395
+#: myhome-legacy/includes/class-myhome-redux.php:1400
+#: myhome-legacy/includes/class-myhome-redux.php:1405
+#: myhome-legacy/includes/class-myhome-redux.php:1410
+#: myhome-legacy/includes/class-myhome-redux.php:1415
+#: myhome-legacy/includes/class-myhome-redux.php:1420
+#: myhome-legacy/includes/class-myhome-redux.php:1425
+#: myhome-legacy/includes/class-myhome-redux.php:1430
+#: myhome-legacy/includes/class-myhome-redux.php:1441
+#: myhome-legacy/includes/class-myhome-redux.php:1446
+#: myhome-legacy/includes/class-myhome-redux.php:1451
+#: myhome-legacy/includes/class-myhome-redux.php:1456
+#: myhome-legacy/includes/class-myhome-redux.php:1461
+#: myhome-legacy/includes/class-myhome-redux.php:1466
+#: myhome-legacy/includes/class-myhome-redux.php:1471
+#: myhome-legacy/includes/class-myhome-redux.php:1476
+#: myhome-legacy/includes/class-myhome-redux.php:1481
+#: myhome-legacy/includes/class-myhome-redux.php:1486
+#: myhome-legacy/includes/class-myhome-redux.php:1491
+#: myhome-legacy/includes/class-myhome-redux.php:1496
+#: myhome-legacy/includes/class-myhome-redux.php:1501
+#: myhome-legacy/includes/class-myhome-redux.php:1506
+#: myhome-legacy/includes/class-myhome-redux.php:1511
+#: myhome-legacy/includes/class-myhome-redux.php:2279
+#: myhome-legacy/includes/class-myhome-redux.php:2285
+#: myhome-legacy/includes/class-myhome-redux.php:2291
+#: myhome-legacy/includes/class-myhome-redux.php:2297
+#: myhome-legacy/includes/class-myhome-redux.php:2303
+msgid "Click here to see what will change"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:514
+#: myhome-legacy/includes/class-myhome-redux.php:1598
+msgid "Primary button background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:519
+#: myhome-legacy/includes/class-myhome-redux.php:1602
+msgid "Primary button font color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:524
+#: myhome-legacy/includes/class-myhome-redux.php:1606
+msgid "Ghost button main color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:529
+#: myhome-legacy/includes/class-myhome-redux.php:1610
+msgid "Ghost button font color hover"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:534
+#: myhome-legacy/includes/class-myhome-redux.php:1614
+msgid "Heading separator color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:539
+#: myhome-legacy/includes/class-myhome-redux.php:1618
+msgid "Carousels - dot"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:544
+#: myhome-legacy/includes/class-myhome-redux.php:1622
+msgid "Carousel - dot active color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:550
+#: myhome-legacy/includes/class-myhome-redux.php:1627
+#: myhome-legacy/includes/class-myhome-redux.php:2977
+#: myhome-legacy/includes/class-myhome-redux.php:2985
+msgid "Top bar"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:555
+#: myhome-legacy/includes/class-myhome-redux.php:652
+#: myhome-legacy/includes/class-myhome-redux.php:673
+#: myhome-legacy/includes/class-myhome-redux.php:704
+#: myhome-legacy/includes/class-myhome-redux.php:1003
+#: myhome-legacy/includes/class-myhome-redux.php:1064
+#: myhome-legacy/includes/class-myhome-redux.php:1125
+#: myhome-legacy/includes/class-myhome-redux.php:1343
+#: myhome-legacy/includes/class-myhome-redux.php:1632
+#: myhome-legacy/includes/class-myhome-redux.php:1712
+#: myhome-legacy/includes/class-myhome-redux.php:1730
+#: myhome-legacy/includes/class-myhome-redux.php:1756
+#: myhome-legacy/includes/class-myhome-redux.php:2000
+#: myhome-legacy/includes/class-myhome-redux.php:2050
+#: myhome-legacy/includes/class-myhome-redux.php:2100
+#: myhome-legacy/includes/class-myhome-redux.php:2278
+msgid "Background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:560
+#: myhome-legacy/includes/class-myhome-redux.php:1636
+msgid "Border bottom color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:565
+#: myhome-legacy/includes/class-myhome-redux.php:662
+#: myhome-legacy/includes/class-myhome-redux.php:1720
+msgid "Text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:570
+#: myhome-legacy/includes/class-myhome-redux.php:1644
+msgid "Separator color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:575
+#: myhome-legacy/includes/class-myhome-redux.php:1648
+msgid "User menu - link background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:580
+#: myhome-legacy/includes/class-myhome-redux.php:1652
+msgid "User menu - link text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:585
+#: myhome-legacy/includes/class-myhome-redux.php:1656
+msgid "User menu - link hover background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:590
+#: myhome-legacy/includes/class-myhome-redux.php:1660
+msgid "User menu - link hover text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:601
+#: myhome-legacy/includes/class-myhome-redux.php:1670
+msgid "Menu background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:606
+#: myhome-legacy/includes/class-myhome-redux.php:1674
+msgid "Menu border bottom color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:611
+#: myhome-legacy/includes/class-myhome-redux.php:1678
+msgid "First level menu text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:616
+#: myhome-legacy/includes/class-myhome-redux.php:1682
+msgid "Submit property button text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:621
+#: myhome-legacy/includes/class-myhome-redux.php:1686
+msgid "Submenu link background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:626
+#: myhome-legacy/includes/class-myhome-redux.php:1690
+msgid "Submenu link text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:631
+#: myhome-legacy/includes/class-myhome-redux.php:1694
+msgid "Submenu link hover background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:636
+#: myhome-legacy/includes/class-myhome-redux.php:1698
+msgid "Submenu link hover text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:641
+#: myhome-legacy/includes/class-myhome-redux.php:1702
+msgid "Flyout menu border color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:647
+#: myhome-legacy/includes/class-myhome-redux.php:1707
+msgid "Page title"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:657
+#: myhome-legacy/includes/class-myhome-redux.php:1008
+#: myhome-legacy/includes/class-myhome-redux.php:1716
+#: myhome-legacy/includes/class-myhome-redux.php:2004
+msgid "Heading text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:668
+#: myhome-legacy/includes/class-myhome-redux.php:1725
+#: myhome-legacy/includes/class-myhome-redux.php:2567
+#: myhome-legacy/includes/class-myhome-redux.php:2599
+msgid "Breadcrumbs"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:678
+#: myhome-legacy/includes/class-myhome-redux.php:1734
+msgid "Links color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:683
+#: myhome-legacy/includes/class-myhome-redux.php:1738
+msgid "Separators color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:688
+#: myhome-legacy/includes/class-myhome-redux.php:1742
+msgid "Property name text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:693
+#: myhome-legacy/includes/class-myhome-redux.php:1746
+msgid "Border top color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:699
+#: myhome-legacy/includes/class-myhome-redux.php:1751
+#: myhome-legacy/includes/class-myhome-redux.php:5128
+msgid "Footer"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:709
+#: myhome-legacy/includes/class-myhome-redux.php:1760
+msgid "Contact widget text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:714
+#: myhome-legacy/includes/class-myhome-redux.php:1764
+msgid "Column headers text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:719
+#: myhome-legacy/includes/class-myhome-redux.php:1768
+msgid "Widgets border color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:724
+#: myhome-legacy/includes/class-myhome-redux.php:1191
+#: myhome-legacy/includes/class-myhome-redux.php:1772
+#: myhome-legacy/includes/class-myhome-redux.php:2154
+msgid "Tags main color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:729
+#: myhome-legacy/includes/class-myhome-redux.php:1307
+#: myhome-legacy/includes/class-myhome-redux.php:1776
+#: myhome-legacy/includes/class-myhome-redux.php:2248
+msgid "Social icons - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:734
+#: myhome-legacy/includes/class-myhome-redux.php:1780
+msgid "Social icons - border color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:739
+#: myhome-legacy/includes/class-myhome-redux.php:1784
+msgid "Social icons - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:744
+#: myhome-legacy/includes/class-myhome-redux.php:1322
+#: myhome-legacy/includes/class-myhome-redux.php:1788
+#: myhome-legacy/includes/class-myhome-redux.php:2260
+msgid "Social icons - background hover"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:749
+#: myhome-legacy/includes/class-myhome-redux.php:1327
+#: myhome-legacy/includes/class-myhome-redux.php:1792
+#: myhome-legacy/includes/class-myhome-redux.php:2264
+msgid "Social icons - border hover"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:754
+#: myhome-legacy/includes/class-myhome-redux.php:1332
+#: myhome-legacy/includes/class-myhome-redux.php:1796
+#: myhome-legacy/includes/class-myhome-redux.php:2268
+msgid "Social icons - font hover"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:759
+#: myhome-legacy/includes/class-myhome-redux.php:1800
+msgid "Copyright area - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:764
+#: myhome-legacy/includes/class-myhome-redux.php:1804
+msgid "Copyright area - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:770
+#: myhome-legacy/includes/class-myhome-redux.php:1809
+#: myhome-legacy/includes/class-myhome-redux.php:3717
+msgid "Single property page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:780
+#: myhome-legacy/includes/class-myhome-redux.php:1818
+msgid "Sections - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:785
+#: myhome-legacy/includes/class-myhome-redux.php:1822
+msgid "Sections - heading color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:790
+#: myhome-legacy/includes/class-myhome-redux.php:1826
+msgid "Sections - heading separator"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:795
+#: myhome-legacy/includes/class-myhome-redux.php:1830
+msgid "Sections - lists dots color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:800
+#: myhome-legacy/includes/class-myhome-redux.php:1834
+msgid "Price background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:805
+#: myhome-legacy/includes/class-myhome-redux.php:1018
+#: myhome-legacy/includes/class-myhome-redux.php:1838
+#: myhome-legacy/includes/class-myhome-redux.php:2012
+msgid "Price text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:810
+#: myhome-legacy/includes/class-myhome-redux.php:1842
+msgid "More info (below price) - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:815
+#: myhome-legacy/includes/class-myhome-redux.php:1846
+msgid "More info (below price) - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:820
+#: myhome-legacy/includes/class-myhome-redux.php:1850
+msgid "Sidebar heading - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:825
+#: myhome-legacy/includes/class-myhome-redux.php:1854
+msgid "Sidebar heading - separator color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:830
+#: myhome-legacy/includes/class-myhome-redux.php:1858
+msgid "Contact Form - send button background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:835
+#: myhome-legacy/includes/class-myhome-redux.php:1862
+msgid "Contact Form - send button text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:841
+#: myhome-legacy/includes/class-myhome-redux.php:1867
+msgid "Property slider"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:846
+#: myhome-legacy/includes/class-myhome-redux.php:1872
+msgid "Property slider - price background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:851
+#: myhome-legacy/includes/class-myhome-redux.php:1876
+msgid "Property slider - price text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:856
+#: myhome-legacy/includes/class-myhome-redux.php:1880
+msgid "Property slider - card background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:861
+#: myhome-legacy/includes/class-myhome-redux.php:1884
+msgid "Property slider - heading text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:866
+#: myhome-legacy/includes/class-myhome-redux.php:1888
+msgid "Slider arrows - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:871
+#: myhome-legacy/includes/class-myhome-redux.php:1892
+msgid "Slider arrows - icon color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:876
+#: myhome-legacy/includes/class-myhome-redux.php:1896
+msgid "Slider arrows - background - hover"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:881
+#: myhome-legacy/includes/class-myhome-redux.php:1900
+msgid "Slider arrows - icon color - hover"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:886
+#: myhome-legacy/includes/class-myhome-redux.php:1904
+msgid "Single property - image popup - close text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:891
+#: myhome-legacy/includes/class-myhome-redux.php:1908
+msgid "Single property - image popup - counter text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:897
+#: myhome-legacy/includes/class-myhome-redux.php:1913
+msgid "Property search form"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:902
+#: myhome-legacy/includes/class-myhome-redux.php:1918
+msgid "Search Form Top / Bottom - background color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:907
+#: myhome-legacy/includes/class-myhome-redux.php:1922
+msgid "Search Form Top / Bottom - border top color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:912
+#: myhome-legacy/includes/class-myhome-redux.php:1926
+msgid "Search Form Top / Bottom - labels color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:917
+#: myhome-legacy/includes/class-myhome-redux.php:1930
+msgid "Search Form Left / Right - labels color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:922
+#: myhome-legacy/includes/class-myhome-redux.php:1934
+msgid "Horizontal - Advanced button - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:927
+#: myhome-legacy/includes/class-myhome-redux.php:1938
+msgid "Horizontal - Advanced Button - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:932
+#: myhome-legacy/includes/class-myhome-redux.php:1942
+msgid "Horizontal - Clear button - color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:937
+#: myhome-legacy/includes/class-myhome-redux.php:1946
+msgid "Horizontal - Clear button - text color hover"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:942
+#: myhome-legacy/includes/class-myhome-redux.php:1950
+msgid "Filters - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:947
+#: myhome-legacy/includes/class-myhome-redux.php:1954
+msgid "Filters - \"Sort by:\" text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:952
+#: myhome-legacy/includes/class-myhome-redux.php:1958
+msgid "Filters - not active sorting type - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:957
+#: myhome-legacy/includes/class-myhome-redux.php:1962
+msgid "Filters - active sorting type - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:962
+#: myhome-legacy/includes/class-myhome-redux.php:1966
+msgid "Filters - grid icon"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:967
+#: myhome-legacy/includes/class-myhome-redux.php:1970
+msgid "Filters - grid icon active"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:972
+#: myhome-legacy/includes/class-myhome-redux.php:1974
+msgid "Search results - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:977
+#: myhome-legacy/includes/class-myhome-redux.php:1978
+msgid "Search - labels e.g. \"for sale (x)\""
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:982
+#: myhome-legacy/includes/class-myhome-redux.php:1982
+msgid "Search end - border"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:987
+#: myhome-legacy/includes/class-myhome-redux.php:1986
+msgid "Load More button - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:992
+#: myhome-legacy/includes/class-myhome-redux.php:1990
+msgid "Load More button - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:998
+#: myhome-legacy/includes/class-myhome-redux.php:1995
+msgid "Property card"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1013
+#: myhome-legacy/includes/class-myhome-redux.php:2008
+msgid "Address text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1023
+#: myhome-legacy/includes/class-myhome-redux.php:2016
+msgid "Additional information text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1028
+#: myhome-legacy/includes/class-myhome-redux.php:1145
+#: myhome-legacy/includes/class-myhome-redux.php:2020
+#: myhome-legacy/includes/class-myhome-redux.php:2116
+msgid "Date text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1033
+#: myhome-legacy/includes/class-myhome-redux.php:2024
+msgid "Details button main color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1038
+#: myhome-legacy/includes/class-myhome-redux.php:2028
+msgid "Details button text color hover"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1043
+#: myhome-legacy/includes/class-myhome-redux.php:2032
+msgid "\"Compare\" text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1048
+#: myhome-legacy/includes/class-myhome-redux.php:2036
+msgid "\"Compare\" active - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1053
+#: myhome-legacy/includes/class-myhome-redux.php:2040
+msgid "\"Compare\" active - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1059
+#: myhome-legacy/includes/class-myhome-redux.php:2045
+msgid "Compare"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1069
+#: myhome-legacy/includes/class-myhome-redux.php:2054
+msgid "Bar border top color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1074
+#: myhome-legacy/includes/class-myhome-redux.php:2058
+msgid "\"Compare: X\" and \"Clear\" text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1079
+#: myhome-legacy/includes/class-myhome-redux.php:2062
+msgid "\"SHOW\" / \"HIDE\" text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1084
+#: myhome-legacy/includes/class-myhome-redux.php:2066
+msgid "Open - column background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1089
+#: myhome-legacy/includes/class-myhome-redux.php:2070
+msgid "Open - column title text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1094
+#: myhome-legacy/includes/class-myhome-redux.php:2074
+msgid "Open - price background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1099
+#: myhome-legacy/includes/class-myhome-redux.php:2078
+msgid "Open - price text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1104
+#: myhome-legacy/includes/class-myhome-redux.php:2082
+msgid "Open - address text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1109
+#: myhome-legacy/includes/class-myhome-redux.php:2086
+msgid "Open - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1114
+#: myhome-legacy/includes/class-myhome-redux.php:2090
+msgid "Open - horizontal lines color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1120
+#: myhome-legacy/includes/class-myhome-redux.php:2095
+msgid "Post card"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1130
+#: myhome-legacy/includes/class-myhome-redux.php:2104
+msgid "Post title"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1135
+#: myhome-legacy/includes/class-myhome-redux.php:1355
+#: myhome-legacy/includes/class-myhome-redux.php:2108
+#: myhome-legacy/includes/class-myhome-redux.php:2290
+msgid "Description text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1140
+#: myhome-legacy/includes/class-myhome-redux.php:2112
+msgid "Date background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1150
+#: myhome-legacy/includes/class-myhome-redux.php:1373
+#: myhome-legacy/includes/class-myhome-redux.php:2120
+#: myhome-legacy/includes/class-myhome-redux.php:2308
+msgid "Button main color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1155
+#: myhome-legacy/includes/class-myhome-redux.php:1378
+#: myhome-legacy/includes/class-myhome-redux.php:2124
+#: myhome-legacy/includes/class-myhome-redux.php:2312
+msgid "Button text color hover"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1161
+#: myhome-legacy/includes/class-myhome-redux.php:2129
+msgid "Blog post"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1166
+#: myhome-legacy/includes/class-myhome-redux.php:2134
+msgid "Post title text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1171
+#: myhome-legacy/includes/class-myhome-redux.php:2138
+msgid "Post meta - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1176
+#: myhome-legacy/includes/class-myhome-redux.php:2142
+msgid "Post meta - link hover text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1181
+#: myhome-legacy/includes/class-myhome-redux.php:2146
+msgid "Post meta - separators color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1186
+#: myhome-legacy/includes/class-myhome-redux.php:2150
+msgid "Post text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1196
+#: myhome-legacy/includes/class-myhome-redux.php:2158
+msgid "Navigation - border top color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1201
+#: myhome-legacy/includes/class-myhome-redux.php:2162
+msgid "Navigation - hover block color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1206
+#: myhome-legacy/includes/class-myhome-redux.php:2166
+msgid "Navigation - prev / next text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1211
+#: myhome-legacy/includes/class-myhome-redux.php:2170
+msgid "Navigation - post name text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1216
+#: myhome-legacy/includes/class-myhome-redux.php:2174
+msgid "Author card - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1221
+#: myhome-legacy/includes/class-myhome-redux.php:2178
+msgid "Author card - label"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1226
+#: myhome-legacy/includes/class-myhome-redux.php:2182
+msgid "Author card - name"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1231
+#: myhome-legacy/includes/class-myhome-redux.php:2186
+msgid "Author card - description"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1236
+#: myhome-legacy/includes/class-myhome-redux.php:2190
+msgid "Comment - author"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1241
+#: myhome-legacy/includes/class-myhome-redux.php:2194
+msgid "Comment - date"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1246
+#: myhome-legacy/includes/class-myhome-redux.php:1261
+#: myhome-legacy/includes/class-myhome-redux.php:1271
+#: myhome-legacy/includes/class-myhome-redux.php:2198
+#: myhome-legacy/includes/class-myhome-redux.php:2210
+#: myhome-legacy/includes/class-myhome-redux.php:2218
+msgid "Comment - edit link"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1251
+#: myhome-legacy/includes/class-myhome-redux.php:2202
+msgid "Comment - text"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1256
+#: myhome-legacy/includes/class-myhome-redux.php:2206
+msgid "Comment - reply"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1266
+#: myhome-legacy/includes/class-myhome-redux.php:2214
+msgid "Comment - comment horizontal line"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1277
+#: myhome-legacy/includes/class-myhome-redux.php:2223
+msgid "Widget sidebar"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1282
+#: myhome-legacy/includes/class-myhome-redux.php:2228
+msgid "Headings text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1287
+#: myhome-legacy/includes/class-myhome-redux.php:2232
+msgid "Headings top border"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1292
+#: myhome-legacy/includes/class-myhome-redux.php:2236
+msgid "Infobox widget text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1297
+#: myhome-legacy/includes/class-myhome-redux.php:2240
+msgid "Menus - link color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1302
+#: myhome-legacy/includes/class-myhome-redux.php:2244
+msgid "Menus - border color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1312
+#: myhome-legacy/includes/class-myhome-redux.php:2252
+msgid "Social icons - border"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1317
+#: myhome-legacy/includes/class-myhome-redux.php:2256
+msgid "Social icons - font"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1338
+#: myhome-legacy/includes/class-myhome-redux.php:2273
+msgid "User card"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1349
+#: myhome-legacy/includes/class-myhome-redux.php:2284
+msgid "Name color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1361
+#: myhome-legacy/includes/class-myhome-redux.php:2296
+msgid "Additional info text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1367
+#: myhome-legacy/includes/class-myhome-redux.php:2302
+msgid "Social icons color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1384
+#: myhome-legacy/includes/class-myhome-redux.php:2317
+#: myhome-legacy/includes/class-myhome-redux.php:2463
+#: templates/widgets/model/listing_map.php:45
+#: templates/widgets/model/listing_map.php:46
+#: templates/widgets/model/listing_map.php:58
+msgid "Map"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1389
+#: myhome-legacy/includes/class-myhome-redux.php:2322
+msgid "Property pin color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1394
+#: myhome-legacy/includes/class-myhome-redux.php:2326
+msgid "Panel background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1399
+#: myhome-legacy/includes/class-myhome-redux.php:2330
+msgid "Panel border"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1404
+#: myhome-legacy/includes/class-myhome-redux.php:2334
+msgid "Panel text / icon color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1409
+#: myhome-legacy/includes/class-myhome-redux.php:2338
+msgid "Button active background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1414
+#: myhome-legacy/includes/class-myhome-redux.php:2342
+msgid "Button active text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1419
+#: myhome-legacy/includes/class-myhome-redux.php:2346
+msgid "Map card - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1424
+#: myhome-legacy/includes/class-myhome-redux.php:2350
+msgid "Map card - property name"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1429
+#: myhome-legacy/includes/class-myhome-redux.php:2354
+msgid "Map card - price color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1435
+#: myhome-legacy/includes/class-myhome-redux.php:2359
+msgid "Form elements"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1440
+#: myhome-legacy/includes/class-myhome-redux.php:2364
+msgid "Input / select / textarea - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1445
+#: myhome-legacy/includes/class-myhome-redux.php:2368
+msgid "Input / select / textarea - font initial"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1450
+#: myhome-legacy/includes/class-myhome-redux.php:2372
+msgid "Input / select / textarea - border"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1455
+#: myhome-legacy/includes/class-myhome-redux.php:2376
+msgid "Input / select / textarea ACTIVE - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1460
+#: myhome-legacy/includes/class-myhome-redux.php:2380
+msgid "Input / select / textarea ACTIVE - border"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1465
+#: myhome-legacy/includes/class-myhome-redux.php:2384
+msgid "Select drop-down - background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1470
+#: myhome-legacy/includes/class-myhome-redux.php:2388
+msgid "Select drop-down - border"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1475
+#: myhome-legacy/includes/class-myhome-redux.php:2392
+msgid "Input / Select active - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1480
+#: myhome-legacy/includes/class-myhome-redux.php:2396
+msgid "Drop-down active - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1485
+#: myhome-legacy/includes/class-myhome-redux.php:2400
+msgid "Drop-down active - background color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1490
+#: myhome-legacy/includes/class-myhome-redux.php:2404
+msgid "Drop-down hover - text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1495
+#: myhome-legacy/includes/class-myhome-redux.php:2408
+msgid "Drop-down hover - background color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1500
+#: myhome-legacy/includes/class-myhome-redux.php:2412
+msgid "Checkbox / radio - label"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1505
+#: myhome-legacy/includes/class-myhome-redux.php:2416
+msgid "Checkbox / radio border color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1510
+#: myhome-legacy/includes/class-myhome-redux.php:2420
+msgid "Checkbox / radio checked background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1533
+#: myhome-legacy/includes/class-myhome-redux.php:2443
+msgid "Choose"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1534
+#: myhome-legacy/includes/class-myhome-redux.php:2444
+msgid "Cancel"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1535
+#: myhome-legacy/includes/class-myhome-redux.php:2445
+msgid "Select Color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1557
+#: myhome-legacy/includes/class-myhome-redux.php:1558
+msgid "MyHome Design"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:1640
+msgid "text color"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2433
+msgid "Click here to see what change"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2471
+msgid "Google API Key"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2473
+msgid "Click here to read how to obtain Google Map API Key"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2479
+msgid "Google Map ID"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2481
+msgid "Click here to read how to create a Google Map ID"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2487
+msgid "Add new property - default map location - latitude"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2488
+#: myhome-legacy/includes/class-myhome-redux.php:2496
+msgid "Click here to read how to get Google Maps latitude and longitude"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2489
+msgid "New York default value: 40.7128"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2495
+msgid "Add new property - default map location - longitude"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2497
+msgid "New York default value: -73.971485"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2502
+msgid "Map style"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2505
+msgid "MyHome gray palette"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2506
+msgid "Default by Google"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2507
+msgid "Custom (Snazzy Maps)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2513
+#: templates/widgets/model/listing_map.php:72
+#: templates/widgets/model/listing_map.php:77
+msgid "Map type"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2516
+msgid "Roadmap"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2517
+msgid "Satellite"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2518
+msgid "Hybrid"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2519
+msgid "Terrain"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2528
+msgid "Snazzy Maps"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2529
+msgid "Visit: https://snazzymaps.com/ - find your favorite map and copy \"JAVASCRIPT STYLE ARRAY\"."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2540
+msgid "\"Marker clustering\" - option"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2546
+msgid "\"Street View\" - option"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2552
+msgid "Load Google Maps API on every page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2573
+msgid "Breadcrumbs - show number of available properties next to the category link"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2591
+#, php-format
+msgid "Position %s"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2600
+msgid "Breadcrumbs \"ON\" changes the property page URL to /parameter1/parameter2/.../name-of-the-property"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2601
+msgid " To make sure it works correctly please:"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2602
+msgid "- choose only this parameters that have single value (e.g. city, property type)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2603
+msgid "- make sure the field is always filled. You can make it required(*) on your front-end submit property form ( /wp-admin/ > MyHome Panel > submit property > edit field > check required > save)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2619
+msgid "Typography"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2627
+msgid "Main font"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2665
+msgid "Main font - italic"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2666
+msgid "Leave empty if \"Main Font\" has no separate italic version."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2688
+msgid "Main font - bold (700)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2714
+msgid "Heading font"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2752
+msgid "Heading font - bold (700)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2806
+msgid "Header"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2815
+msgid "Header general"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2816
+msgid "To make menu options works, your menu \"display location\" must be set to \"MH Primary\" (edit menu, scroll to the bottom, set display location checkbox). Mega Main Menu plugin must be active."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2825
+msgid "This is a default logo for desktop and mobile menu"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2827
+msgid "Logo default"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2833
+msgid "This logo will be used on pages with transparent menu only"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2836
+msgid "Transparent menu logo"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2842
+msgid "Sticky menu"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2849
+msgid "Sticky transparent Style"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2851
+#: myhome-legacy/includes/class-myhome-redux.php:5138
+msgid "Light background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2865
+msgid "Display \"Submit Property\" button"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2875
+msgid "Full width menu and top bars container"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2876
+msgid "By default max width is 1170px, but you can change it for fullwidth"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2884
+msgid "Menu background \"primary color\""
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2885
+msgid "Change the menu background into primary color and first level items text color into white"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2894
+msgid "Desktop menu height (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2901
+msgid "Logo height (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2902
+msgid "Height of the default logo and transparent menu logo. Cannot be bigger than menu height."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2910
+msgid "Logo margin top (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2917
+msgid "Logo margin right (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2923
+msgid "Hide menu logo on the desktop"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2924
+msgid "Menu logo will be displayed only on the mobile. This option can be useful if you have logo in the top bar, but you do not want to display top bar on the mobile."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2931
+msgid "First level item align"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2933
+msgid "left"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2934
+msgid "right"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2935
+msgid "center"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2944
+msgid "Font size of first level item (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2951
+msgid "First level item margin right (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2952
+msgid "Default: 10"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2953
+msgid "You can also use negative values e.g. -5."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2960
+msgid "Font size of the dropdown menu item (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2967
+msgid "Desktop menu - drop-down width (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2986
+msgid "Additional bar with contact information at the top of the menu"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2989
+msgid "none"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2990
+msgid "Small - white background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2991
+msgid "Small - primary color background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:2992
+msgid "Big - white background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3000
+msgid "Hide top bar on mobile"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3008
+msgid "Display user bar"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3018
+msgid "User bar login text"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3019
+msgid "Login / Register"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3030
+msgid "Login / Register link - open popup"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3042
+msgid "This logo will be displayed for screens larger than 1024px only. On mobile theme will still use \"Default Logo\""
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3045
+msgid "Logo - Top Bar Big"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3055
+msgid "Logo - Top Bar Big height (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3067
+msgid "Logo - Top Bar Big margin top (px)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3079
+#: myhome-legacy/includes/class-myhome-redux.php:5259
+msgid "518-520 5th Ave, New York, USA"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3081
+msgid "Address"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3091
+#: myhome-legacy/includes/class-myhome-redux.php:5235
+msgid "(123) 345-6789"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3093
+#: myhome-legacy/includes/class-myhome-redux.php:4768
+msgid "Phone"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3103
+msgid "support@tangibledesign.net"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3105
+#: myhome-legacy/includes/class-myhome-redux.php:4775
+msgid "Email"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3115
+#: myhome-legacy/includes/class-myhome-redux.php:3127
+#: myhome-legacy/includes/class-myhome-redux.php:3139
+#: myhome-legacy/includes/class-myhome-redux.php:3151
+msgid "#"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3117
+msgid "Facebook (URL)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3129
+msgid "Linkedin (URL)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3141
+msgid "Twitter (URL)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3153
+msgid "Instagram (URL)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3164
+msgid "TikTok (URL)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3175
+msgid "Telegram (URL)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3190
+msgid "Currency switcher"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3197
+msgid "Default currency"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3206
+msgid "WPML - show language switcher (flags)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3224
+#: myhome-legacy/includes/class-myhome-redux.php:3266
+#: myhome-legacy/templates/top-title.php:16
+#: myhome-legacy/templates/top-title.php:70
+msgid "Blog"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3234
+msgid "Blog general"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3242
+msgid "Sidebar position"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3244
+#: myhome-legacy/includes/class-myhome-redux.php:4922
+msgid "Left"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3245
+#: myhome-legacy/includes/class-myhome-redux.php:4923
+msgid "Right"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3253
+msgid "Post grid style"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3255
+#: myhome-legacy/includes/class-myhome-redux.php:3354
+msgid "1 column"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3256
+#: myhome-legacy/includes/class-myhome-redux.php:3355
+msgid "2 columns"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3257
+#: myhome-legacy/includes/class-myhome-redux.php:3356
+msgid "3 columns"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3258
+#: myhome-legacy/includes/class-myhome-redux.php:3357
+msgid "4 columns"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3265
+msgid "Blog title"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3271
+msgid "Blog subtitle"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3278
+msgid "Blog: \"Read More\" button text"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3284
+msgid "Use custom sidebar for blog"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3285
+msgid "New \"MH Blog Sidebar\" will appear at /wp-admin/ >> Appearance > Widgets and it will be displayed on your blog."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3297
+msgid "Single post"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3305
+msgid "Display an author"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3312
+msgid "Display tags"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3319
+msgid "Display navigation"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3326
+msgid "Display comments"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3333
+msgid "Display related posts"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3340
+msgid "Total number of related posts to display"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3352
+msgid "Related posts style"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3374
+msgid "Blog top title"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3382
+msgid "Display top title on blog"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3389
+msgid "Blog top title style"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3391
+#: myhome-legacy/includes/class-myhome-redux.php:5351
+msgid "Gray"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3392
+msgid "Image"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3405
+msgid "Upload background image"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3406
+#: myhome-legacy/includes/class-myhome-redux.php:5150
+msgid "Recommended size 1920x500"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3425
+msgid "Property options"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3435
+msgid "\"Property Video\" - module"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3442
+msgid "\"Virtual Tour\" - module"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3449
+msgid "\"Property Plans\" - module"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3455
+msgid "\"Attachments\" - module"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3461
+msgid "\"Favorite Properties\" - module"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3467
+msgid "\"Save Search\" - module"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3473
+msgid "\"Compare Properties\" - module"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3481
+msgid "Display dates when property was added (e.g. 3 days ago)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3482
+msgid "Date on the property cards and single property \"Additional Info\""
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3489
+msgid "Disable Property Google Map Address"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3495
+msgid "Display map on the single property page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3506
+msgid "\"Property cards gallery\" - on the search form"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3507
+msgid "It changes how property card looks like on search form results. If this option is \"OFF\" - the featured image is displayed. If it is \"ON\" it is gallery."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3514
+msgid "\"Property cards gallery\" - max number of photos"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3515
+msgid "Empty field = unlimited"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3521
+msgid "Archive title"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3522
+#: myhome-legacy/templates/top-title.php:40
+msgid "Properties"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3527
+msgid "Archive title image"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3528
+msgid "Please use big image e.g. 1920x500"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3534
+msgid "Single property - slug"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3535
+msgid "Change slug from http://yourdomain/properties/estate-name to http://yourdomain/newslug/estate-name"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3542
+msgid "Clicking property - open in the new tab"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3543
+msgid "Change behavior of: search forms, maps, property carousels, property lists, related properties cards. Property slider will still open property in the same window."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3550
+msgid "Delete pictures when property is deleted"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3571
+msgid "Display sidebar"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3578
+msgid "Display \"Contact Form\""
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3588
+msgid "Display \"User Profile\""
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3597
+msgid "Display \"Agency Profile\""
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3606
+msgid "Use sticky sidebar"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3612
+msgid "Use attribute icons on single property page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3619
+msgid "Display additional info"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3620
+msgid "ID, Views and dates if it is not off (Published Date, Last Update Date)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3629
+msgid "Single property - style"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3631
+msgid "Gallery"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3632
+msgid "Gallery - Auto Height"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3633
+msgid "Slider"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3639
+msgid "Single Property - big header with featured image background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3648
+msgid "Single property - display all prices / multiple currencies"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3649
+msgid "If you have more than 1 currency it will make all currencies visible in the same time on the single property page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3659
+msgid "Single property - map size"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3660
+msgid "If you change map size to small you need to visit MyHome Panel >> Single Property and set its position to make it visible."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3663
+msgid "Full width - at the bottom of the property page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3664
+msgid "Small - available in the Property Fields >> Property Page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3665
+msgid "Hide"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3671
+msgid "Single Property - map zoom"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3678
+msgid "Enable comments support"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3679
+msgid "You can read how it works - "
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3686
+msgid "Single property - display related properties"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3687
+msgid "If you turn on related property, please visit MyHome Panel >> Single Property and set its position to make it visible."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3694
+msgid "Number of related properties to display"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3707
+#, php-format
+msgid "Related by %s"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3733
+#: myhome-legacy/includes/class-myhome-redux.php:3745
+msgid "Select form"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3759
+#: myhome-legacy/includes/class-myhome-redux.php:4931
+msgid "Label"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3761
+msgid "Reply to the listing"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3765
+#: myhome-legacy/includes/class-myhome-redux.php:4850
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2633
+#: src/tgm/class-tgm-plugin-activation.php:2632
+msgid "Type"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3769
+msgid "Contact Form 7 (plugin)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3775
+msgid "Send emails to"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3779
+msgid "User assigned to property"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3780
+msgid "Specify one email"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3788
+msgid "Specify email"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3803
+msgid "Single property contact"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3811
+msgid "Show near"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3818
+msgid "Active at start"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3825
+msgid "Distance unit"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3827
+msgid "km"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3828
+msgid "miles"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3836
+msgid "\"show near\" radius (unit set above)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3837
+msgid "Properties around the selected pin with the set radius will be displayed after clicking \"Show near\" button."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3851
+msgid "Users"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3901
+msgid "Enable Frontend user panel"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3908
+msgid "Every agent can edit every property"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3914
+msgid "Buyer can submit property"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3918
+msgid "Only logged in users can add properties"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3926
+msgid "Moderation of properties added by users"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3927
+msgid "If it is on, property added by user must be accepted by admin to show"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3938
+msgid "Disable backend for agent/agency/buyer users"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3942
+msgid "Show agents on agency page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3951
+msgid "Choose panel page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3962
+msgid "or type page panel URL"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3963
+msgid "Usually: http://yourdomain/panel/"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3971
+msgid "Redirect after user email activation"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3974
+msgid "Submit property page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3975
+msgid "Panel page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3976
+msgid "Pricing table"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3985
+msgid "Frontend panel delete type"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3986
+msgid "When user delete property using frontend panel, property can be permanently deleted or trashed"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3991
+msgid "Delete"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:3992
+msgid "Trash"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4003
+msgid "User roles"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4008
+msgid "Agent role"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4014
+msgid "Agent role display"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4017
+#: myhome-legacy/includes/class-myhome-redux.php:4138
+msgid "Agent"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4020
+msgid "Agency role"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4026
+msgid "Agency role display"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4029
+#: myhome-legacy/includes/class-myhome-redux.php:4139
+msgid "Agency"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4032
+msgid "Buyer role"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4038
+msgid "Buyer role display"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4041
+#: myhome-legacy/includes/class-myhome-redux.php:4140
+msgid "Buyer"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4044
+msgid "Agent base url"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4050
+msgid "Agency base url"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4056
+msgid "Other roles base url"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4066
+msgid "Registration"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4067
+#: myhome-legacy/includes/class-myhome-redux.php:4627
+msgid "If you do not get WordPress emails probably your server is blocking sending it. In this case please use SMTP solution - "
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4076
+msgid "Frontend registration"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4082
+msgid "Add \"I agree to the Terms of Service\" checkbox"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4092
+msgid "Terms of Service Page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4104
+msgid "Agent can join agency"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4125
+msgid "User can select account type"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4135
+msgid "Initial role"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4136
+msgid "Important when user can't select account type"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4152
+msgid "Login"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4153
+msgid "Register"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4156
+msgid "Which tab should be active at start"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4165
+msgid "Confirmation email"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4174
+msgid "Confirmation email - link expire in (hours):"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4184
+msgid "Confirmation email - subject"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4185
+#: myhome-legacy/includes/class-myhome-redux.php:4219
+#: myhome-legacy/includes/class-myhome-redux.php:4231
+msgid "Available: {{username}}"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4187
+#, php-format
+msgid "Account Details for %s at MyHome"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4196
+msgid "Confirmation email - body"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4197
+msgid "Available: {{username}}, {{confirmation_link}}"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4199
+#, php-format
+msgid "Thank you for registering at MyHome. Your account is created and must be activated before you can use it. To activate the account click on the following link or copy-paste it in your browser: %s"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4210
+msgid "Welcome email"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4218
+msgid "Welcome email - subject"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4221
+msgid "Welcome to MyHome!"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4230
+msgid "Welcome email - body"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4233
+msgid "You have successfully joined MyHome."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4246
+msgid "Social login and register"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4252
+msgid "Enable social login"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4258
+#: myhome-legacy/includes/class-myhome-redux.php:4782
+msgid "Facebook"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4260
+msgid "Click here to read how to configure Facebook Social Login"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4262
+msgid "Facebook callback link: "
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4272
+msgid "Facebook - App ID"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4282
+msgid "Facebook - App Secret"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4292
+#: myhome-legacy/includes/class-myhome-redux.php:4789
+msgid "Twitter"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4294
+msgid "Click here to read how to configure Twitter Social Login"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4296
+msgid "Twitter callback link: "
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4306
+msgid "Twitter - Consumer Key (API Key)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4316
+msgid "Twitter - Consumer Secret (API Secret)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4326
+msgid "Google"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4328
+msgid "Click here to read how to configure Google Social Login"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4330
+msgid "Google callback link: "
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4340
+msgid "Google - Client ID"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4350
+msgid "Google - Client secret"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4393
+msgid "LinkedIn"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4395
+msgid "Click here to read how to configure Linkedin Social Login"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4397
+msgid "Linkedin callback link: "
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4407
+msgid "Linkedin - Client ID"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4417
+msgid "Linkedin - Client Secret"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4464
+msgid "Google reCAPTCHA"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4465
+msgid "Front-end panel must be enabled to run Google reCAPTCHA (MyHome Theme > Users > General > \"Enable Frontend user panel\")"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4473
+msgid "Enable Google reCAPTCHA"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4481
+msgid "Site key"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4490
+msgid "Secret key"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4507
+msgid "Property Form"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4513
+msgid "Assign temporary drafts of properties (for guest users)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4519
+msgid "Validate number field"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4525
+msgid "Max number of images in the gallery"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4531
+msgid "Max size of single image (MB)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4537
+msgid "Max plans number per property"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4543
+msgid "Max size of single plan (MB)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4549
+msgid "Max attachments number per property"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4555
+msgid "Max size of single attachment (MB)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4561
+msgid "Properties expire after X days"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4564
+msgid "0 or empty = never"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4568
+msgid "Use Text Fields \"Static Values\" options also on the front-end panel (submit property / edit property)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4577
+msgid "Payments (WooCommerce)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4584
+msgid "Payment module"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4593
+msgid "Pricing table page"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4602
+msgid "Number of properties that new registered user can add for free"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4612
+msgid "Number of featured properties that new registered user can add for free"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4626
+msgid "Email notifications"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4634
+msgid "Notifications email"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4637
+msgid "Default WordPress email"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4638
+msgid "Custom email"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4644
+msgid "Custom email for notifications"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4653
+msgid "Get notification when new property has been added"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4659
+msgid "Get notification when property has been added and require moderation"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4666
+msgid "Get notification when property has been updated"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4672
+msgid "Get notification when new user has been registered"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4678
+msgid "Notify user when property has been approved"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4684
+msgid "Property approved email - subject"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4685
+#: myhome-legacy/includes/class-myhome-redux.php:4714
+msgid "Allowed: {{property_name}}, {{property_ID}}"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4687
+#, php-format
+msgid "Congratulation %s has been approved"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4695
+msgid "Property approved email - body"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4696
+msgid "Allowed: {{username}}, {{property_name}}, {{property__ID}}, {{property_link}}"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4699
+#, php-format
+msgid "You can find your property here: %s"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4707
+msgid "Notify agent when his property was declined"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4713
+msgid "Property declined email - subject"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4716
+#, php-format
+msgid "Unfortunately %s has not been approved"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4724
+msgid "Property declined email - body"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4725
+msgid "Allowed: {{username}}, {{property_name}}, {{property__ID}}"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4736
+msgid "Notify agent when agency send invitation"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4741
+msgid "Notify agent when agency send invitation - message"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4742
+msgid "Dear {{username}},"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4743
+msgid "{{agency_name}} invites you to join their agency account. You can accept/decline invitation in your user panel {{panel_link}}"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4744
+msgid "Regards,"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4745
+msgid "Administrator"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4746
+msgid "Allowed: {{username}}, {{agency_name}}, {{panel_link}}"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4758
+msgid "User fields"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4759
+msgid "This field are available for Admin, Agent and Agency role. It will be not displayed for Buyer."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4796
+msgid "Instagram"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4803
+msgid "Linkedin"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4826
+msgid "Newest"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4827
+msgid "Price (high to low)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4829
+msgid "Price (low to high)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4831
+msgid "Popular"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4832
+msgid "Alphabetical order"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4834
+msgid "Reverse alphabetical order"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4843
+msgid "Search form"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4853
+msgid "Progressive loading"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4854
+msgid "Pagination"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4861
+msgid "Default view"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4862
+msgid "If you use \"left\" or \"right\" search form sidebar, max 2 columns are available"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4866
+msgid "Three columns"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4867
+msgid "Two columns"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4868
+msgid "Row"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4875
+msgid "Properties limit"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4881
+msgid "Display number of results (e.g. 40 Found)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4888
+msgid "Lazy loading"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4898
+msgid "Show load more button after N loads"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4909
+msgid "Load more button label"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4910
+msgid "Load more"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4919
+msgid "Search form position"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4924
+msgid "Top"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4943
+msgid "Number of filters to show before the \"Advanced\" button"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4954
+msgid "Display \"advanced\" button"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4965
+msgid "Display \"clear\" button"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4975
+msgid "Hide save search (if enabled)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4982
+msgid "Display \"sort by\""
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4989
+msgid "Sort by - default"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:4998
+msgid "Show Sort by - newest"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5007
+msgid "Show Sort by - popular"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5016
+msgid "Show Sort by - price (high to low)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5025
+msgid "Show Sort by - price (low to high)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5034
+msgid "Show Sort by - alphabetical"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5044
+msgid "Display \"view types\""
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5056
+#, php-format
+msgid "Show %s filter"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5064
+msgid "Category pages"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5067
+msgid ""
+"Below options will change Single Agent Page and Single Attribute Page (eg. property type, city).\n"
+"                 It will not influence on any Visual Composer Element eg. Homepages / Maps."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5076
+#: myhome-legacy/includes/class-myhome-redux.php:5313
+msgid "Other"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5083
+msgid "Submit property - dropdown list order of values"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5085
+msgid "Most popular"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5086
+msgid "Alphabetically"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5098
+msgid "Single property module - plans - first plan opened by default"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5107
+msgid "Property cards - description "
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5108
+msgid "Length (letters)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5114
+msgid "Show all prices / multiple currencies on listing card"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5136
+msgid "Footer Style"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5139
+msgid "Dark background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5140
+msgid "Image background"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5149
+msgid "Upload Background Image"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5161
+msgid "Background Image Parallax"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5173
+msgid "Display Widget Area"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5179
+msgid "Columns"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5182
+msgid "2"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5183
+msgid "3"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5184
+msgid "4"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5185
+msgid "5"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5197
+msgid "Display Footer Widget"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5210
+msgid "Upload Footer Widget logo"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5221
+msgid "Edit Footer Widget Text"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5222
+msgid "After a time we drew near the road, and as we did so we heard the clatter of hoofs and saw through the tree stems three cavalry soldiers riding slowly towards Woking."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5234
+msgid "Edit Footer Widget phone"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5246
+msgid "Edit Footer Widget email"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5247
+msgid "support@tangibledesing.net"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5258
+msgid "Edit Footer Widget address"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5270
+msgid "Display Copyright Information"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5277
+msgid "Edit copyright text"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5278
+msgid "2018 MyHome by TangibleDesign. All rights reserved."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5292
+msgid "Social"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5298
+msgid "Facebook optimization"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5321
+msgid "Display MyHome welcome panel"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5327
+msgid "Enable Gutenberg editor"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5333
+msgid "Error 404 page title"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5340
+msgid "Error 404 page subtitle"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5347
+msgid "Active inputs style"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5358
+msgid "Short testimonials"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5359
+msgid "This option \"ON\" makes all testimonials visible only in the carousels. The testimonials have no unique pages."
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5380
+msgid "Blog read more text"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5384
+msgid "Load more (button label)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5388
+msgid "Archive properties title "
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-redux.php:5392
+msgid "Footer copyright text"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-scripts.php:71
+msgid "Disable address autocomplete when marker position is changed (please click ENTER after typing text)"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-scripts.php:395
+#, php-format
+msgid "%s"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-scripts.php:2173
+msgctxt "Lato font: on or off"
+msgid "on"
+msgstr ""
+
+#: myhome-legacy/includes/class-myhome-scripts.php:2177
+msgctxt "Play font: on or off"
+msgid "on"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:334
+#: src/tgm/class-tgm-plugin-activation.php:332
+msgid "Install Required Plugins"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:335
+#: src/tgm/class-tgm-plugin-activation.php:333
+msgid "Install Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:337
+#: src/tgm/class-tgm-plugin-activation.php:335
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:339
+#: src/tgm/class-tgm-plugin-activation.php:337
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:340
+#: src/tgm/class-tgm-plugin-activation.php:338
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#. translators: 1: plugin name(s).
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:341
+#: src/tgm/class-tgm-plugin-activation.php:339
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:347
+#: src/tgm/class-tgm-plugin-activation.php:345
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:353
+#: src/tgm/class-tgm-plugin-activation.php:351
+#, php-format
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:359
+#: src/tgm/class-tgm-plugin-activation.php:357
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:365
+#: src/tgm/class-tgm-plugin-activation.php:363
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:371
+#: src/tgm/class-tgm-plugin-activation.php:369
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:377
+#: src/tgm/class-tgm-plugin-activation.php:375
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:382
+#: src/tgm/class-tgm-plugin-activation.php:380
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:387
+#: src/tgm/class-tgm-plugin-activation.php:385
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:392
+#: src/tgm/class-tgm-plugin-activation.php:390
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:393
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:906
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2617
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3666
+#: src/tgm/class-tgm-plugin-activation.php:391
+#: src/tgm/class-tgm-plugin-activation.php:910
+#: src/tgm/class-tgm-plugin-activation.php:2616
+#: src/tgm/class-tgm-plugin-activation.php:3665
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:394
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3244
+#: src/tgm/class-tgm-plugin-activation.php:392
+#: src/tgm/class-tgm-plugin-activation.php:3242
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:395
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3037
+#: src/tgm/class-tgm-plugin-activation.php:393
+#: src/tgm/class-tgm-plugin-activation.php:3035
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:397
+#: src/tgm/class-tgm-plugin-activation.php:395
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:399
+#: src/tgm/class-tgm-plugin-activation.php:397
+#, php-format
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:401
+#: src/tgm/class-tgm-plugin-activation.php:399
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:403
+#: src/tgm/class-tgm-plugin-activation.php:400
+msgid "Dismiss this notice"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:404
+#: src/tgm/class-tgm-plugin-activation.php:401
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:405
+#: src/tgm/class-tgm-plugin-activation.php:402
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:600
+#: src/tgm/class-tgm-plugin-activation.php:605
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:601
+#: src/tgm/class-tgm-plugin-activation.php:606
+msgid "Update Required"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:1014
+#: src/tgm/class-tgm-plugin-activation.php:1017
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:1014
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:1017
+#: src/tgm/class-tgm-plugin-activation.php:1017
+#: src/tgm/class-tgm-plugin-activation.php:1020
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:1017
+#: src/tgm/class-tgm-plugin-activation.php:1020
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:1202
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3033
+#: src/tgm/class-tgm-plugin-activation.php:1204
+#: src/tgm/class-tgm-plugin-activation.php:3031
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2063
+#: src/tgm/class-tgm-plugin-activation.php:2065
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2354
+#: src/tgm/class-tgm-plugin-activation.php:2356
+msgid "Required"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2357
+#: src/tgm/class-tgm-plugin-activation.php:2359
+msgid "Recommended"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2373
+#: src/tgm/class-tgm-plugin-activation.php:2375
+msgid "WordPress Repository"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2376
+#: src/tgm/class-tgm-plugin-activation.php:2378
+msgid "External Source"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2379
+#: src/tgm/class-tgm-plugin-activation.php:2381
+msgid "Pre-Packaged"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2396
+#: src/tgm/class-tgm-plugin-activation.php:2398
+msgid "Not Installed"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2400
+#: src/tgm/class-tgm-plugin-activation.php:2402
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2402
+#: src/tgm/class-tgm-plugin-activation.php:2404
+msgid "Active"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2408
+#: src/tgm/class-tgm-plugin-activation.php:2410
+msgid "Required Update not Available"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2411
+#: src/tgm/class-tgm-plugin-activation.php:2413
+msgid "Requires Update"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2414
+#: src/tgm/class-tgm-plugin-activation.php:2416
+msgid "Update recommended"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2423
+#: src/tgm/class-tgm-plugin-activation.php:2425
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2469
+#: src/tgm/class-tgm-plugin-activation.php:2471
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2474
+#: src/tgm/class-tgm-plugin-activation.php:2475
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2478
+#: src/tgm/class-tgm-plugin-activation.php:2479
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2482
+#: src/tgm/class-tgm-plugin-activation.php:2483
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2564
+#: src/tgm/class-tgm-plugin-activation.php:2565
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2572
+#: src/tgm/class-tgm-plugin-activation.php:2573
+msgid "Installed version:"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2580
+#: src/tgm/class-tgm-plugin-activation.php:2581
+msgid "Minimum required version:"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2592
+#: src/tgm/class-tgm-plugin-activation.php:2593
+msgid "Available version:"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2616
+#: src/tgm/class-tgm-plugin-activation.php:2616
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2631
+#: src/tgm/class-tgm-plugin-activation.php:2630
+msgid "Plugin"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2632
+#: src/tgm/class-tgm-plugin-activation.php:2631
+msgid "Source"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2637
+#: src/tgm/class-tgm-plugin-activation.php:2636
+msgid "Version"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2638
+#: src/tgm/class-tgm-plugin-activation.php:2637
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2687
+#: src/tgm/class-tgm-plugin-activation.php:2686
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2692
+#: src/tgm/class-tgm-plugin-activation.php:2691
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2698
+#: src/tgm/class-tgm-plugin-activation.php:2697
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2768
+#: src/tgm/class-tgm-plugin-activation.php:2767
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2801
+#: src/tgm/class-tgm-plugin-activation.php:2800
+msgid "Install"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2807
+#: src/tgm/class-tgm-plugin-activation.php:2806
+msgid "Update"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2810
+#: src/tgm/class-tgm-plugin-activation.php:2809
+msgid "Activate"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2841
+#: src/tgm/class-tgm-plugin-activation.php:2840
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2843
+#: src/tgm/class-tgm-plugin-activation.php:2842
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2884
+#: src/tgm/class-tgm-plugin-activation.php:2883
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2886
+#: src/tgm/class-tgm-plugin-activation.php:2885
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:2992
+#: src/tgm/class-tgm-plugin-activation.php:2991
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3018
+#: src/tgm/class-tgm-plugin-activation.php:3017
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3243
+#: src/tgm/class-tgm-plugin-activation.php:3241
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3583
+#: src/tgm/class-tgm-plugin-activation.php:3581
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3586
+#: src/tgm/class-tgm-plugin-activation.php:3584
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3588
+#: src/tgm/class-tgm-plugin-activation.php:3586
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3593
+#: src/tgm/class-tgm-plugin-activation.php:3590
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3595
+#: src/tgm/class-tgm-plugin-activation.php:3592
+#: src/tgm/class-tgm-plugin-activation.php:3601
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3596
+#: src/tgm/class-tgm-plugin-activation.php:3594
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3598
+#: src/tgm/class-tgm-plugin-activation.php:3596
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3601
+#: src/tgm/class-tgm-plugin-activation.php:3599
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3603
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3604
+#: src/tgm/class-tgm-plugin-activation.php:3603
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: myhome-legacy/includes/class-tgm-plugin-activation.php:3606
+#: src/tgm/class-tgm-plugin-activation.php:3605
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: myhome-legacy/includes/menu/class-myhome-menu.php:98
+msgid "MH Primary"
+msgstr ""
+
+#: myhome-legacy/includes/menu/class-myhome-menu.php:221
+msgid "Submit property"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Frontend Panel"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Blank"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Full Width Page with Top Title"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Full Width Page"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Left Sidebar Page with Top Title"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Left Sidebar Page"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Right Sidebar Page with Top Title"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Right Sidebar Page"
+msgstr ""
+
+#: myhome-legacy/search.php:52
+msgid "No results"
+msgstr ""
+
+#: myhome-legacy/templates/author.php:29
+msgid "Post author"
+msgstr ""
+
+#: myhome-legacy/templates/breadcrumbs.php:22
+msgid "Return to Search"
+msgstr ""
+
+#: myhome-legacy/templates/content-single-estate.php:161
+#: myhome-legacy/templates/single-estate-partials/sidebar.php:38
+msgid "See Map"
+msgstr ""
+
+#: myhome-legacy/templates/content-single.php:22
+msgid "Category:"
+msgstr ""
+
+#: myhome-legacy/templates/nav-single.php:10
+msgid "previous"
+msgstr ""
+
+#: myhome-legacy/templates/nav-single.php:23
+msgid "next"
+msgstr ""
+
+#: myhome-legacy/templates/post-vertical.php:23
+#: myhome-legacy/templates/related-posts.php:29
+msgid "..."
+msgstr ""
+
+#: myhome-legacy/templates/related-posts.php:6
+msgid "Related posts"
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/agent-list.php:111
+#: myhome-legacy/templates/shortcodes/carousel-agent.php:101
+msgid "Full Profile"
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/carousel-estate.php:194
+#: myhome-legacy/templates/shortcodes/list-estate.php:191
+msgid "Details"
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/packages.php:17
+msgid "One time offer"
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/packages.php:24
+msgid "Free"
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/packages.php:31
+msgid "Properties number:"
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/packages.php:34
+msgid "Featured number:"
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/packages.php:44
+msgid "Buy now"
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/packages.php:49
+msgid "It is one time offer."
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/packages.php:51
+msgid "You have already used it."
+msgstr ""
+
+#: myhome-legacy/templates/shortcodes/slider.php:22
+msgid "Slider Placeholder"
+msgstr ""
+
+#: myhome-legacy/templates/single-estate-partials/agency.php:85
+#: myhome-legacy/templates/single-estate-partials/profile.php:101
+#, php-format
+msgid "All by %s"
+msgstr ""
+
+#: myhome-legacy/templates/single-estate-partials/info.php:8
+msgid "ID:"
+msgstr ""
+
+#: myhome-legacy/templates/single-estate-partials/info.php:13
+msgid "Published:"
+msgstr ""
+
+#: myhome-legacy/templates/single-estate-partials/info.php:17
+msgid "Last Update:"
+msgstr ""
+
+#: myhome-legacy/templates/single-estate-partials/info.php:22
+msgid "Views:"
+msgstr ""
+
+#: myhome-legacy/templates/top-title.php:94
+msgid "Search result for "
+msgstr ""
+
+#: searchform.php:30
+msgid "Search …"
+msgstr ""
+
+#. translators: 1: plugin name.
+#: src/tgm/class-tgm-plugin-activation.php:3592
+#: src/tgm/class-tgm-plugin-activation.php:3601
+msgid "Show Details"
+msgstr ""
+
+#. translators: 1: plugin name.
+#: src/tgm/class-tgm-plugin-activation.php:3592
+#: src/tgm/class-tgm-plugin-activation.php:3601
+msgid "Hide Details"
+msgstr ""
+
+#: src/version-selector.php:18
+msgid "MyHome Setup"
+msgstr ""
+
+#: src/version-selector.php:20
+msgid "Choose Your Page Builder"
+msgstr ""
+
+#: src/version-selector.php:21
+msgid "Please select which page builder you would like to use with MyHome theme."
+msgstr ""
+
+#: src/version-selector.php:24
+msgid "Elementor is a powerful, user-friendly page builder with a drag-and-drop interface. It offers extensive customization and is regularly updated with new features."
+msgstr ""
+
+#: src/version-selector.php:32
+msgid "Use Elementor"
+msgstr ""
+
+#: src/version-selector.php:35
+msgid "WPBakery Page Builder"
+msgstr ""
+
+#: src/version-selector.php:36
+msgid "WPBakery Page Builder is reliable and compatible with many themes. While it’s a solid choice, Elementor receives more frequent updates and new features."
+msgstr ""
+
+#: src/version-selector.php:43
+msgid "Use WPBakery Page Builder"
+msgstr ""
+
+#: src/version-selector.php:49
+msgid "Please note that Elementor and WPBakery demos are not interchangeable. Elements from an Elementor demo cannot be used in a WPBakery demo, and vice versa. Choose the builder that best suits your needs."
+msgstr ""
+
+#: src/version-selector.php:52
+msgid "Save Changes"
+msgstr ""
+
+#: src/version-selector.php:61
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: src/version-selector.php:65
+msgid "Invalid request."
+msgstr ""
+
+#: templates/blog/404.php:13
+#: templates/blog/404.php:31
+msgid "Oops! That page can’t be found."
+msgstr ""
+
+#: templates/blog/404.php:35
+msgid "Back to homepage"
+msgstr ""
+
+#: templates/blog/footer.php:12
+msgid "Copyright ©"
+msgstr ""
+
+#: templates/blog/index.php:13
+#, php-format
+msgid "Search: %s"
+msgstr ""
+
+#: templates/blog/index.php:129
+msgid "Read More"
+msgstr ""
+
+#: templates/blog/index.php:251
+msgid "Couldn't find what you're looking for!"
+msgstr ""
+
+#: templates/blog/index.php:253
+msgid "If you want to rephrase your query, here is your chance:"
+msgstr ""
+
+#: templates/widgets/general/idx-broker-wrapper.php:7
+msgid "IDX Broker Placeholder"
+msgstr ""
+
+#: templates/widgets/general/idx-broker-wrapper.php:8
+msgid "The live IDX Broker feed appears on the published page. This editor shows a placeholder instead."
+msgstr ""
+
+#: templates/widgets/general/idxplugin-console.php:42
+msgid "Widget Type"
+msgstr ""
+
+#: templates/widgets/general/idxplugin-console.php:52
+msgid "Selected Widget"
+msgstr ""
+
+#: templates/widgets/general/idxplugin-console.php:81
+msgid "IDX Plugin Widget"
+msgstr ""
+
+#: templates/widgets/general/search/partials/map.php:47
+msgid "You must add Google maps API key to display map"
+msgstr ""
+
+#: templates/widgets/general/search/partials/map.php:56
+msgid "Click here to add Google Maps API Key"
+msgstr ""
+
+#: templates/widgets/model/listing_map.php:107
+msgid "Map controls"
+msgstr ""
+
+#: templates/widgets/model/listing_map.php:116
+#: templates/widgets/model/listing_map.php:118
+msgid "Exit fullscreen"
+msgstr ""
+
+#: templates/widgets/model/listing_map.php:116
+#: templates/widgets/model/listing_map.php:118
+msgid "Enter fullscreen"
+msgstr ""
+
+#: templates/widgets/model/listing_map.php:139
+#: templates/widgets/model/listing_map.php:140
+msgid "Zoom in"
+msgstr ""
+
+#: templates/widgets/model/listing_map.php:152
+#: templates/widgets/model/listing_map.php:153
+msgid "Zoom out"
+msgstr ""
