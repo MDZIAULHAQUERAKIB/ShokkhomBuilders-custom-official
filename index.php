@@ -1,12 +1,17 @@
 <?php
-if (class_exists('Vc_Manager')) {
-    if (is_tax()) {
-        require 'myhome-legacy/taxonomy.php';
-        return;
-    }
+/**
+ * Front to the WordPress application. This file doesn't do anything, but loads
+ * wp-blog-header.php which does and tells WordPress to load the theme.
+ *
+ * @package WordPress
+ */
 
-    require 'myhome-legacy/index.php';
-    return;
-}
+/**
+ * Tells WordPress to load the WordPress theme and output it.
+ *
+ * @var bool
+ */
+define( 'WP_USE_THEMES', true );
 
-myhome_load_template('templates/blog/index');
+/** Loads the WordPress Environment and Template */
+require __DIR__ . '/wp-blog-header.php';

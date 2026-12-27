@@ -1,0 +1,14 @@
+# Backup snapshots & local logs
+_backups/
+*.log
+*.zip
+*.rar
+*.tar.gz
+
+# Local environment wp-config (keep wp-config-sample.php in git)
+wp-config.php
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
